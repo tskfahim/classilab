@@ -1,0 +1,35 @@
+/* ======================  Feature-info Start  ======================*/
+.feature-info {
+    background-color: hsl(var(--black) / 0.02);
+    border: 1px solid hsl(var(--border-color) / 0.6); 
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    height: 100%;
+    transition: all 0.3s ease;
+    &:hover {
+        background-color: hsl(var(--black) / 0.04);
+        border-color: hsl(var(--base)/.4);
+    }
+    &__icon {
+        --icon-size: 60px;
+        width: var(--icon-size);
+        height: var(--icon-size);
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    &__title {
+        font-size: clamp(1rem, 0.8611rem + 0.4444vw, 1.25rem);
+        font-weight: 600;
+        color: hsl(var(--black));
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+    &__subtitle {
+        font-size: 14px;
+        color: hsl(var(--black) / 0.7);
+    }
+}
+/* ======================  Feature-info End  ======================*/

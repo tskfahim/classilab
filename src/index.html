@@ -1,0 +1,1202 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title> Html Template</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Fontasosome -->
+  <link rel="stylesheet" href="assets/css/fontasosome.min.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <!-- fancybox -->
+  <link rel="stylesheet" href="assets/css/fancybox.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Odometer -->
+  <link rel="stylesheet" href="assets/css/odometer.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+  
+  <!--==================== Overlay Start ====================-->
+  <div class="body-overlay"></div>
+  <!--==================== Overlay End ====================-->
+
+  <!--==================== Sidebar Overlay End ====================-->
+  <div class="sidebar-overlay"></div>
+  <!--==================== Sidebar Overlay End ====================-->
+
+  <!-- ==================== Scroll to Top start ==================== --> 
+  <div class="progress-wrap">
+    <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+      <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
+    </svg>
+  </div>
+  <!-- ==================== Scroll to Top End Here ==================== -->
+
+  
+<!-- ==================== Header Start Here ==================== -->
+<header class="header" id="header" data-direction="top">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand logo-wrapper" href="index.html">
+                <img src="assets/images/logo/logo-w.png" alt="Logo" class="img-fluid">
+            </a>
+            <div class="d-flex align-items-center gap-2 order-1">
+                <a href="#" class="btn btn--sm btn--white"><i class="fa-solid fa-plus"></i> Post Ad</a>
+                <button class="navbar-toggler btn btn--base btn--sm btn--icon" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                        <a class="navbar-brand logo-wrapper" href="index.html">
+                            <img src="assets/images/logo/logo-white.png" alt="Logo" class="img-fluid">
+                        </a>
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <div class="navbar-nav justify-content-center flex-grow-1">
+                        <ul class="navbar-nav nav_list">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="categories.html">All Ads</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="navbar-nav justify-content-end me-lg-3">
+                        <ul class="navbar-nav nav_list">
+                            <li class="nav-item">
+                                <div class="dropdown lang-box">
+                                    <button class="lang-box-btn" data-bs-toggle="dropdown">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M7 8.37931H11.5M17 8.37931H14.5M11.5 8.37931H14.5M11.5 8.37931V7M14.5 8.37931C13.9725 10.2656 12.8679 12.0487 11.6071 13.6158M8.39286 17C9.41205 16.0628 10.5631 14.9134 11.6071 13.6158M11.6071 13.6158C10.9643 12.8621 10.0643 11.6426 9.80714 11.0909M11.6071 13.6158L13.5357 15.6207"></path>
+                                            <path d="M2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12Z"></path>
+                                        </svg>
+                                        <span class="text">English</span>
+                                    </button>
+                                    <ul class="dropdown-menu dropdown-menu-end">
+                                        <li class="lang-box-item">
+                                            <a href="#" class="lang-box-link">
+                                                <div class="thumb">
+                                                    <img src="assets/images/language/en.png" alt="img">
+                                                </div>
+                                                <span class="text">English</span>
+                                            </a>
+                                        </li>
+                                        <li class="lang-box-item">
+                                            <a href="#" class="lang-box-link">
+                                                <div class="thumb">
+                                                    <img src="assets/images/language/in.png" alt="img">
+                                                </div>
+                                                <span class="text">Hindi</span>
+                                            </a>
+                                        </li>
+                                        <li class="lang-box-item">
+                                            <a href="#" class="lang-box-link">
+                                                <div class="thumb">
+                                                    <img src="assets/images/language/bn.png" alt="img">
+                                                </div>
+                                                <span class="text">Bangla</span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="login.html">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M15.5 10.5C15.5 8.567 13.933 7 12 7C10.067 7 8.5 8.567 8.5 10.5C8.5 12.433 10.067 14 12 14C13.933 14 15.5 12.433 15.5 10.5Z"></path>
+                                        <path d="M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12Z"></path>
+                                        <path d="M18 20C18 16.6863 15.3137 14 12 14C8.68629 14 6 16.6863 6 20"></path>
+                                    </svg>
+                                    <span>Login</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<!-- ==================== Header End Here ==================== -->
+<main>
+    <!--==========================  Banner Section Start  ==========================-->
+<section class="banner-section">
+    <div class="container bg-img banner-container" data-background-image="assets/images/thumbs/banner3.png">
+        <div class="banner-content">
+            <div class="row gy-5">
+                <div class="col-lg-8">
+                    <h1 class="banner-content__title">The Ultimate Marketplace for Buying &amp; Selling.</h1>
+                    <p class="banner-content__subtitle">Search from over 3k+ Active Ads in 22+ Categories.</p>
+                    <div class="banner-search">
+                        <form class="d-flex gap-3">
+                            <div class="input-group input--group">
+                                <input type="search" class="form-control form--control" placeholder="Enter keyword, title">
+                                <button class="input-group-text" type="submit">
+                                    <i class="fa-solid fa-tags"></i>
+                                </button>
+                            </div>
+                            <select class="form-select form--select select2" name="" id="">
+                                <option value="US" data-src="assets/images/flags/us.png">United States</option>
+                                <option value="CA" data-src="assets/images/flags/bd.png">Bangladesh</option>
+                                <option value="GB" data-src="assets/images/flags/fr.png">France</option>
+                                <option value="AU" data-src="assets/images/flags/pak.png">Pakistan</option>
+                            </select>
+                            <button class="btn btn--base"><i class="fa-solid fa-magnifying-glass fs-14 me-2"></i>
+                                Search</button>
+                        </form>
+                        <div class="d-flex align-items-center gap-3 mt-3">
+                            <h6 class="mb-0 fs-14 fw-semibold text--white">Popular Keyword -</h6>
+                            <ul class="banner-content__keyword">
+                                <li><a href="#">Car</a></li>
+                                <li><a href="#">House</a></li>
+                                <li><a href="#">Bike</a></li>
+                                <li><a href="#">Cycle</a></li>
+                                <li><a href="#">Laptop</a></li>
+                                <li><a href="#">Mobile</a></li>
+                                <li><a href="#">Tab</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--==========================  Banner Section End  ==========================--> 
+    <!--==========================  Category Section Start  ==========================-->
+<section class="category-section my-80">
+    <div class="container">
+        <div class="section-title"> 
+            <h2 class="section-title__title">Buy and Sell from Our Top Categories</h2> 
+        </div> 
+        <div class="category-cards"> 
+            <div class="category-card">
+    <div class="category-card__img">
+        <img src="assets/images/category/mobiles.png" alt="icon">
+    </div>
+    <div class="category-card__content">
+        <h6 class="category-card__title"><a href="categories.html" class="stretched-link">Mobile Phones</a></h6>
+        <span class="category-card__count">34,067 Ads</span>
+    </div>
+</div>
+            <div class="category-card">
+    <div class="category-card__img">
+        <img src="assets/images/category/electronics.png" alt="icon">
+    </div>
+    <div class="category-card__content">
+        <h6 class="category-card__title"><a href="categories.html" class="stretched-link">Electronics</a></h6>
+        <span class="category-card__count">50,673 Ads</span>
+    </div>
+</div>
+            <div class="category-card">
+    <div class="category-card__img">
+        <img src="assets/images/category/vehicles.png" alt="icon">
+    </div>
+    <div class="category-card__content">
+        <h6 class="category-card__title"><a href="categories.html" class="stretched-link">Vehicles</a></h6>
+        <span class="category-card__count">34,067 Ads</span>
+    </div>
+</div>
+            <div class="category-card">
+    <div class="category-card__img">
+        <img src="assets/images/category/property.png" alt="icon">
+    </div>
+    <div class="category-card__content">
+        <h6 class="category-card__title"><a href="categories.html" class="stretched-link">Property</a></h6>
+        <span class="category-card__count">34,067 Ads</span>
+    </div>
+</div> 
+            <div class="category-card">
+    <div class="category-card__img">
+        <img src="assets/images/category/home-electronics.png" alt="icon">
+    </div>
+    <div class="category-card__content">
+        <h6 class="category-card__title"><a href="categories.html" class="stretched-link">Home &amp; Living</a></h6>
+        <span class="category-card__count">34,067 Ads</span>
+    </div>
+</div>
+            <div class="category-card">
+    <div class="category-card__img">
+        <img src="assets/images/category/pet.png" alt="icon">
+    </div>
+    <div class="category-card__content">
+        <h6 class="category-card__title"><a href="categories.html" class="stretched-link">Pets &amp; Animals</a></h6>
+        <span class="category-card__count">34,067 Ads</span>
+    </div>
+</div>
+            <div class="category-card">
+    <div class="category-card__img">
+        <img src="assets/images/category/mens-fashion.png" alt="icon">
+    </div>
+    <div class="category-card__content">
+        <h6 class="category-card__title"><a href="categories.html" class="stretched-link">Men's Fashion</a></h6>
+        <span class="category-card__count">34,067 Ads</span>
+    </div>
+</div>
+            <div class="category-card">
+    <div class="category-card__img">
+        <img src="assets/images/category/womens-fashion.png" alt="icon">
+    </div>
+    <div class="category-card__content">
+        <h6 class="category-card__title"><a href="categories.html" class="stretched-link">Women's Fashion</a></h6>
+        <span class="category-card__count">34,067 Ads</span>
+    </div>
+</div>
+            <div class="category-card">
+    <div class="category-card__img">
+        <img src="assets/images/category/sports.png" alt="icon">
+    </div>
+    <div class="category-card__content">
+        <h6 class="category-card__title"><a href="categories.html" class="stretched-link">Hobbies, Sports &amp; Kids</a></h6>
+        <span class="category-card__count">34,067 Ads</span>
+    </div>
+</div>
+            <div class="category-card">
+    <div class="category-card__img">
+        <img src="assets/images/category/agricultural.png" alt="icon">
+    </div>
+    <div class="category-card__content">
+        <h6 class="category-card__title"><a href="categories.html" class="stretched-link">Agriculture</a></h6>
+        <span class="category-card__count">34,067 Ads</span>
+    </div>
+</div>
+            <div class="category-card">
+    <div class="category-card__img">
+        <img src="assets/images/category/essentials.png" alt="icon">
+    </div>
+    <div class="category-card__content">
+        <h6 class="category-card__title"><a href="categories.html" class="stretched-link">Essentials</a></h6>
+        <span class="category-card__count">34,067 Ads</span>
+    </div>
+</div>
+            <div class="category-card">
+    <div class="category-card__img">
+        <img src="assets/images/category/services.png" alt="icon">
+    </div>
+    <div class="category-card__content">
+        <h6 class="category-card__title"><a href="categories.html" class="stretched-link">Services</a></h6>
+        <span class="category-card__count">34,067 Ads</span>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<!--==========================  Category Section End  ==========================--> 
+    <!--==========================  Featured Section Start  ==========================-->
+<section class="featured-section my-80">
+    <div class="container">
+        <div class="section-title">
+            <div class="d-flex justify-content-between align-items-center">
+                <h2 class="section-title__title">Featured Advertisements</h2>
+                <div class="d-flex align-items-center gap-2">
+                    <button class="featured-prev arrow-slid">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="featured-next arrow-slid">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="featured-slide swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="featured-item">
+    <div class="feature-badge">
+        <span>Featured</span>
+    </div>
+    <div class="featured-item__img">
+        <figure>
+            <img src="assets/images/thumbs/phone1.png" alt="Featured Image">
+        </figure>
+        <figure>
+            <img src="assets/images/thumbs/phone2.png" alt="Featured Image">
+        </figure>
+        <figure>
+            <img src="assets/images/thumbs/phone3.png" alt="Featured Image">
+        </figure>
+    </div>
+    <div class="featured-item__content">
+        <div class="featured-item__meta">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="1.5" cy="1.5" r="1.5" transform="matrix(1 0 0 -1 16 8)"></circle>
+                <path d="M2.77423 11.1439C1.77108 12.2643 1.7495 13.9546 2.67016 15.1437C4.49711 17.5033 6.49674 19.5029 8.85633 21.3298C10.0454 22.2505 11.7357 22.2289 12.8561 21.2258C15.8979 18.5022 18.6835 15.6559 21.3719 12.5279C21.6377 12.2187 21.8039 11.8397 21.8412 11.4336C22.0062 9.63798 22.3452 4.46467 20.9403 3.05974C19.5353 1.65481 14.362 1.99377 12.5664 2.15876C12.1603 2.19608 11.7813 2.36233 11.472 2.62811C8.34412 5.31646 5.49781 8.10211 2.77423 11.1439Z"></path>
+            </svg>
+            <span>Mobile Phones</span>
+        </div>
+        <a href="product-details.html" class="featured-item__title stretched-link">
+            Samsung 6 Month Use For Sale
+        </a>
+        <ul class="featured-item__list">
+            <li>
+                <i class="fa-solid fa-clock"></i>
+                <span>30 Dec 10:43 pm</span>
+            </li>
+            <li>.</li>
+            <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>123 Main St, New York</span>
+            </li>
+        </ul>
+        <div class="featured-item__price">
+            $12,000 <sup>USD</sup>
+        </div>
+    </div>
+</div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="featured-item">
+    <div class="feature-badge">
+        <span>Featured</span>
+    </div>
+    <div class="featured-item__img">
+        <figure>
+            <img src="assets/images/thumbs/laptop1.png" alt="Featured Image">
+        </figure>
+        <figure>
+            <img src="assets/images/thumbs/laptop2.png" alt="Featured Image">
+        </figure>
+        <figure>
+            <img src="assets/images/thumbs/laptop3.png" alt="Featured Image">
+        </figure>
+    </div>
+    <div class="featured-item__content">
+        <div class="featured-item__meta">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="1.5" cy="1.5" r="1.5" transform="matrix(1 0 0 -1 16 8)"></circle>
+                <path d="M2.77423 11.1439C1.77108 12.2643 1.7495 13.9546 2.67016 15.1437C4.49711 17.5033 6.49674 19.5029 8.85633 21.3298C10.0454 22.2505 11.7357 22.2289 12.8561 21.2258C15.8979 18.5022 18.6835 15.6559 21.3719 12.5279C21.6377 12.2187 21.8039 11.8397 21.8412 11.4336C22.0062 9.63798 22.3452 4.46467 20.9403 3.05974C19.5353 1.65481 14.362 1.99377 12.5664 2.15876C12.1603 2.19608 11.7813 2.36233 11.472 2.62811C8.34412 5.31646 5.49781 8.10211 2.77423 11.1439Z"></path>
+            </svg>
+            <span>Electronics</span>
+        </div>
+        <a href="product-details.html" class="featured-item__title stretched-link">
+            Laptop 6 Month Use For Sale
+        </a>
+        <ul class="featured-item__list">
+            <li>
+                <i class="fa-solid fa-clock"></i>
+                <span>30 Dec 10:43 pm</span>
+            </li>
+            <li>.</li>
+            <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>123 Main St, New York</span>
+            </li>
+        </ul>
+        <div class="featured-item__price">
+            $12,000 <sup>USD</sup>
+        </div>
+    </div>
+</div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="featured-item">
+    <div class="feature-badge">
+        <span>Featured</span>
+    </div>
+    <div class="featured-item__img">
+        <figure>
+            <img src="assets/images/thumbs/car1.png" alt="Featured Image">
+        </figure>
+        <figure>
+            <img src="assets/images/thumbs/car2.png" alt="Featured Image">
+        </figure>
+        <figure>
+            <img src="assets/images/thumbs/car3.png" alt="Featured Image">
+        </figure>
+    </div>
+    <div class="featured-item__content">
+        <div class="featured-item__meta">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="1.5" cy="1.5" r="1.5" transform="matrix(1 0 0 -1 16 8)"></circle>
+                <path d="M2.77423 11.1439C1.77108 12.2643 1.7495 13.9546 2.67016 15.1437C4.49711 17.5033 6.49674 19.5029 8.85633 21.3298C10.0454 22.2505 11.7357 22.2289 12.8561 21.2258C15.8979 18.5022 18.6835 15.6559 21.3719 12.5279C21.6377 12.2187 21.8039 11.8397 21.8412 11.4336C22.0062 9.63798 22.3452 4.46467 20.9403 3.05974C19.5353 1.65481 14.362 1.99377 12.5664 2.15876C12.1603 2.19608 11.7813 2.36233 11.472 2.62811C8.34412 5.31646 5.49781 8.10211 2.77423 11.1439Z"></path>
+            </svg>
+            <span>Vehicle</span>
+        </div>
+        <a href="product-details.html" class="featured-item__title stretched-link">
+            Car 8 Month Use For Sale
+        </a>
+        <ul class="featured-item__list">
+            <li>
+                <i class="fa-solid fa-clock"></i>
+                <span>30 Dec 10:43 pm</span>
+            </li>
+            <li>.</li>
+            <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>123 Main St, New York</span>
+            </li>
+        </ul>
+        <div class="featured-item__price">
+            $12,000 <sup>USD</sup>
+        </div>
+    </div>
+</div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="featured-item">
+    <div class="feature-badge">
+        <span>Featured</span>
+    </div>
+    <div class="featured-item__img">
+        <figure>
+            <img src="assets/images/thumbs/phone1.png" alt="Featured Image">
+        </figure>
+        <figure>
+            <img src="assets/images/thumbs/phone2.png" alt="Featured Image">
+        </figure>
+        <figure>
+            <img src="assets/images/thumbs/phone3.png" alt="Featured Image">
+        </figure>
+    </div>
+    <div class="featured-item__content">
+        <div class="featured-item__meta">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="1.5" cy="1.5" r="1.5" transform="matrix(1 0 0 -1 16 8)"></circle>
+                <path d="M2.77423 11.1439C1.77108 12.2643 1.7495 13.9546 2.67016 15.1437C4.49711 17.5033 6.49674 19.5029 8.85633 21.3298C10.0454 22.2505 11.7357 22.2289 12.8561 21.2258C15.8979 18.5022 18.6835 15.6559 21.3719 12.5279C21.6377 12.2187 21.8039 11.8397 21.8412 11.4336C22.0062 9.63798 22.3452 4.46467 20.9403 3.05974C19.5353 1.65481 14.362 1.99377 12.5664 2.15876C12.1603 2.19608 11.7813 2.36233 11.472 2.62811C8.34412 5.31646 5.49781 8.10211 2.77423 11.1439Z"></path>
+            </svg>
+            <span>Mobile Phones</span>
+        </div>
+        <a href="product-details.html" class="featured-item__title stretched-link">
+            Samsung 6 Month Use For Sale
+        </a>
+        <ul class="featured-item__list">
+            <li>
+                <i class="fa-solid fa-clock"></i>
+                <span>30 Dec 10:43 pm</span>
+            </li>
+            <li>.</li>
+            <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>123 Main St, New York</span>
+            </li>
+        </ul>
+        <div class="featured-item__price">
+            $12,000 <sup>USD</sup>
+        </div>
+    </div>
+</div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="featured-item">
+    <div class="feature-badge">
+        <span>Featured</span>
+    </div>
+    <div class="featured-item__img">
+        <figure>
+            <img src="assets/images/thumbs/laptop1.png" alt="Featured Image">
+        </figure>
+        <figure>
+            <img src="assets/images/thumbs/laptop2.png" alt="Featured Image">
+        </figure>
+        <figure>
+            <img src="assets/images/thumbs/laptop3.png" alt="Featured Image">
+        </figure>
+    </div>
+    <div class="featured-item__content">
+        <div class="featured-item__meta">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="1.5" cy="1.5" r="1.5" transform="matrix(1 0 0 -1 16 8)"></circle>
+                <path d="M2.77423 11.1439C1.77108 12.2643 1.7495 13.9546 2.67016 15.1437C4.49711 17.5033 6.49674 19.5029 8.85633 21.3298C10.0454 22.2505 11.7357 22.2289 12.8561 21.2258C15.8979 18.5022 18.6835 15.6559 21.3719 12.5279C21.6377 12.2187 21.8039 11.8397 21.8412 11.4336C22.0062 9.63798 22.3452 4.46467 20.9403 3.05974C19.5353 1.65481 14.362 1.99377 12.5664 2.15876C12.1603 2.19608 11.7813 2.36233 11.472 2.62811C8.34412 5.31646 5.49781 8.10211 2.77423 11.1439Z"></path>
+            </svg>
+            <span>Electronics</span>
+        </div>
+        <a href="product-details.html" class="featured-item__title stretched-link">
+            Laptop 6 Month Use For Sale
+        </a>
+        <ul class="featured-item__list">
+            <li>
+                <i class="fa-solid fa-clock"></i>
+                <span>30 Dec 10:43 pm</span>
+            </li>
+            <li>.</li>
+            <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>123 Main St, New York</span>
+            </li>
+        </ul>
+        <div class="featured-item__price">
+            $12,000 <sup>USD</sup>
+        </div>
+    </div>
+</div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="featured-item">
+    <div class="feature-badge">
+        <span>Featured</span>
+    </div>
+    <div class="featured-item__img">
+        <figure>
+            <img src="assets/images/thumbs/car1.png" alt="Featured Image">
+        </figure>
+        <figure>
+            <img src="assets/images/thumbs/car2.png" alt="Featured Image">
+        </figure>
+        <figure>
+            <img src="assets/images/thumbs/car3.png" alt="Featured Image">
+        </figure>
+    </div>
+    <div class="featured-item__content">
+        <div class="featured-item__meta">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="1.5" cy="1.5" r="1.5" transform="matrix(1 0 0 -1 16 8)"></circle>
+                <path d="M2.77423 11.1439C1.77108 12.2643 1.7495 13.9546 2.67016 15.1437C4.49711 17.5033 6.49674 19.5029 8.85633 21.3298C10.0454 22.2505 11.7357 22.2289 12.8561 21.2258C15.8979 18.5022 18.6835 15.6559 21.3719 12.5279C21.6377 12.2187 21.8039 11.8397 21.8412 11.4336C22.0062 9.63798 22.3452 4.46467 20.9403 3.05974C19.5353 1.65481 14.362 1.99377 12.5664 2.15876C12.1603 2.19608 11.7813 2.36233 11.472 2.62811C8.34412 5.31646 5.49781 8.10211 2.77423 11.1439Z"></path>
+            </svg>
+            <span>Vehicle</span>
+        </div>
+        <a href="product-details.html" class="featured-item__title stretched-link">
+            Car 8 Month Use For Sale
+        </a>
+        <ul class="featured-item__list">
+            <li>
+                <i class="fa-solid fa-clock"></i>
+                <span>30 Dec 10:43 pm</span>
+            </li>
+            <li>.</li>
+            <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>123 Main St, New York</span>
+            </li>
+        </ul>
+        <div class="featured-item__price">
+            $12,000 <sup>USD</sup>
+        </div>
+    </div>
+</div>
+                </div> 
+            </div>
+        </div>
+    </div>
+</section>
+<!--==========================  Featured Section End  ==========================--> 
+    <!--==========================  Top-locations Section Start  ==========================-->
+<section class="top-locations-section my-80">
+    <div class="container">
+        <div class="section-title">
+            <div class="d-flex justify-content-between align-items-center">
+                <h2 class="section-title__title">Top Locations</h2> 
+            </div>
+        </div>
+        <div class="top-locations">
+            <div class="top-locations-item">
+    <div class="top-locations-item__img">
+        <img src="assets/images/locations/liberty.png" alt="Featured Image">
+    </div>
+    <div class="top-locations-item__content">
+        <a href="#" class="top-locations-item__title stretched-link">Istanbul</a>
+        <p class="top-locations-item__count">(256)</p>
+    </div>
+</div>
+            <div class="top-locations-item">
+    <div class="top-locations-item__img">
+        <img src="assets/images/locations/eiffel.png" alt="Featured Image">
+    </div>
+    <div class="top-locations-item__content">
+        <a href="#" class="top-locations-item__title stretched-link">New York</a>
+        <p class="top-locations-item__count">(256)</p>
+    </div>
+</div>
+            <div class="top-locations-item">
+    <div class="top-locations-item__img">
+        <img src="assets/images/locations/leaning.png" alt="Featured Image">
+    </div>
+    <div class="top-locations-item__content">
+        <a href="#" class="top-locations-item__title stretched-link">Tokyo</a>
+        <p class="top-locations-item__count">(256)</p>
+    </div>
+</div>
+            <div class="top-locations-item">
+    <div class="top-locations-item__img">
+        <img src="assets/images/locations/london.png" alt="Featured Image">
+    </div>
+    <div class="top-locations-item__content">
+        <a href="#" class="top-locations-item__title stretched-link">London</a>
+        <p class="top-locations-item__count">(256)</p>
+    </div>
+</div>
+            <div class="top-locations-item">
+    <div class="top-locations-item__img">
+        <img src="assets/images/locations/paris.png" alt="Featured Image">
+    </div>
+    <div class="top-locations-item__content">
+        <a href="#" class="top-locations-item__title stretched-link">Paris</a>
+        <p class="top-locations-item__count">(256)</p>
+    </div>
+</div>
+            <div class="top-locations-item">
+    <div class="top-locations-item__img">
+        <img src="assets/images/locations/pagoda.png" alt="Featured Image">
+    </div>
+    <div class="top-locations-item__content">
+        <a href="#" class="top-locations-item__title stretched-link">Bangkok</a>
+        <p class="top-locations-item__count">(256)</p>
+    </div>
+</div>
+            
+            <div class="top-locations-item">
+    <div class="top-locations-item__img">
+        <img src="assets/images/locations/liberty.png" alt="Featured Image">
+    </div>
+    <div class="top-locations-item__content">
+        <a href="#" class="top-locations-item__title stretched-link">Istanbul</a>
+        <p class="top-locations-item__count">(256)</p>
+    </div>
+</div>
+            <div class="top-locations-item">
+    <div class="top-locations-item__img">
+        <img src="assets/images/locations/eiffel.png" alt="Featured Image">
+    </div>
+    <div class="top-locations-item__content">
+        <a href="#" class="top-locations-item__title stretched-link">New York</a>
+        <p class="top-locations-item__count">(256)</p>
+    </div>
+</div>
+            <div class="top-locations-item">
+    <div class="top-locations-item__img">
+        <img src="assets/images/locations/leaning.png" alt="Featured Image">
+    </div>
+    <div class="top-locations-item__content">
+        <a href="#" class="top-locations-item__title stretched-link">Tokyo</a>
+        <p class="top-locations-item__count">(256)</p>
+    </div>
+</div>
+            <div class="top-locations-item">
+    <div class="top-locations-item__img">
+        <img src="assets/images/locations/london.png" alt="Featured Image">
+    </div>
+    <div class="top-locations-item__content">
+        <a href="#" class="top-locations-item__title stretched-link">London</a>
+        <p class="top-locations-item__count">(256)</p>
+    </div>
+</div>  
+        </div> 
+    </div> 
+</section>
+<!--==========================  Top-locations Section End  ==========================--> 
+    <!--==========================  Process Section Start  ==========================-->
+<section class="process-section">
+    <div class="container">
+         <div class="section-title">
+            <div class="d-flex justify-content-between align-items-center">
+                <h2 class="section-title__title">Check Out Our Work Process</h2> 
+            </div>
+        </div>
+        <div class="process-content">
+            <div class="process-item">
+                <div class="process-item__icon">
+                    <img src="assets/images/thumbs/account.png" alt="account">
+                </div>
+                <h3 class="process-item__title">Create Your Account</h3> 
+            </div>
+            <div class="process-item">
+                <div class="process-item__icon">
+                    <img src="assets/images/thumbs/ad.png" alt="ad">
+                </div>
+                <h3 class="process-item__title">Post Your Ad</h3> 
+            </div>
+            <div class="process-item">
+                <div class="process-item__icon">
+                    <img src="assets/images/thumbs/buy-sell.png" alt="buy">
+                </div>
+                <h3 class="process-item__title">Buy or Sell</h3> 
+            </div>
+        </div>
+    </div>
+</section>
+<!--==========================  Process Section End  ==========================-->
+    <!--==========================  Counter Section Start  ==========================-->
+<section class="counter-section my-80">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 align-self-center">
+                <div class="section-title">
+                    <h2 class="section-title__title">
+                        Powerful Milestones That Showcase the ClassiLab
+                    </h2>
+                    <p>
+                        Our journey is measured by real results—active users, successful listings, and
+                        businesses empowered to connect, grow, and succeed every day.
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-6 align-self-center">
+                <div class="counter-content">
+                    <div class="counter-item">
+                        <h3 class="counter-item__title">
+                            <span class="odometer" data-odometer-final="80">21</span>K
+                        </h3>
+                        <p class="counter-item__subtitle">Total User</p>
+                    </div>
+                    <div class="counter-item">
+                        <h3 class="counter-item__title">
+                            <span class="odometer" data-odometer-final="90">14</span>k
+                        </h3>
+                        <p class="counter-item__subtitle">Total Free Ad</p>
+                    </div>
+                    <div class="counter-item">
+                        <h3 class="counter-item__title">
+                            <span class="odometer" data-odometer-final="95">30</span>K
+                        </h3>
+                        <p class="counter-item__subtitle">Total Feature Ad</p>
+                    </div>
+                    <div class="counter-item">
+                        <h3 class="counter-item__title">
+                            <span class="odometer" data-odometer-final="109">016</span>K
+                        </h3>
+                        <p class="counter-item__subtitle">Total Visitor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--==========================  Counter Section End  ==========================-->
+    <!--==========================  Feature-info Section Start  ==========================-->
+<section class="feature-info-section my-80">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4">
+                <div class="feature-info">
+                    <div class="feature-info__icon">
+                        <img src="assets/images/thumbs/payments.png" alt="image">
+                    </div>
+                    <div class="feature-info__content">
+                        <h2 class="feature-info__title">Safe and Reliable Payments</h2>
+                        <p class="feature-info__subtitle">Got a question or issue? Our dedicated support team is available around the clock to assist you with your buying or selling needs.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="feature-info">
+                    <div class="feature-info__icon">
+                        <img src="assets/images/thumbs/anytime.png" alt="image">
+                    </div>
+                    <div class="feature-info__content">
+                        <h2 class="feature-info__title">We're Here to Help Anytime</h2>
+                        <p class="feature-info__subtitle">Got a question or issue? Our dedicated support team is available around the clock to assist you with your buying or selling needs.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="feature-info">
+                    <div class="feature-info__icon">
+                        <img src="assets/images/thumbs/effortlessly.png" alt="image">
+                    </div>
+                    <div class="feature-info__content">
+                        <h2 class="feature-info__title">Post, Edit &amp; Sell Effortlessly</h2>
+                        <p class="feature-info__subtitle">Got a question or issue? Our dedicated support team is available around the clock to assist you with your buying or selling needs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--==========================  Feature-info Section End  ==========================--> 
+    <!--========================== Testimonials Section Start ==========================-->
+<section class="testimonials-section my-80">
+    <div class="container">
+         <div class="section-title">
+            <div class="d-flex justify-content-between align-items-center">
+                <h2 class="section-title__title">Our Onaravole Clients Have to Say</h2>
+                <div class="d-flex align-items-center gap-2">
+                    <button class="say-prev arrow-slid">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="say-next arrow-slid">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div> 
+        <div class="mt-60">
+            <div class="testimonial-slide swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+    <div class="testimonial-card__body">
+        <div class="testimonial-card__quote">
+            <svg width="32" height="34" viewBox="0 0 32 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3.66933 0C7.87917 0 10.5528 1.21745 11.6907 3.65234C9.472 19.5455 7.56617 27.4922 5.97333 27.4922H3.66933C1.22317 27.4922 0 21.095 0 8.30083V5.44537C0.455168 1.81511 1.67816 0 3.66933 0ZM27.3067 5.44537C30.4355 6.3307 32 7.28256 32 8.30083C27.904 14.8086 25.5147 23.065 24.832 33.0703L23.6373 34H22.528C19.3992 34 17.8347 30.3255 17.8347 22.9766C19.3707 11.2891 22.528 5.44537 27.3067 5.44537Z" fill="currentColor"></path>
+            </svg> 
+
+        </div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </div>
+    <div class="testimonial-card__footer">
+        <figure>
+            <img src="assets/images/thumbs/01.png" alt="img">
+        </figure>
+        <div class="testimonial-card__info">
+            <h5 class="testimonial-card__name">John Doe</h5>
+            <span class="testimonial-card__designation">CEO, Company</span>
+        </div>
+    </div>
+</div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+    <div class="testimonial-card__body">
+        <div class="testimonial-card__quote">
+            <svg width="32" height="34" viewBox="0 0 32 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3.66933 0C7.87917 0 10.5528 1.21745 11.6907 3.65234C9.472 19.5455 7.56617 27.4922 5.97333 27.4922H3.66933C1.22317 27.4922 0 21.095 0 8.30083V5.44537C0.455168 1.81511 1.67816 0 3.66933 0ZM27.3067 5.44537C30.4355 6.3307 32 7.28256 32 8.30083C27.904 14.8086 25.5147 23.065 24.832 33.0703L23.6373 34H22.528C19.3992 34 17.8347 30.3255 17.8347 22.9766C19.3707 11.2891 22.528 5.44537 27.3067 5.44537Z" fill="currentColor"></path>
+            </svg> 
+
+        </div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </div>
+    <div class="testimonial-card__footer">
+        <figure>
+            <img src="assets/images/thumbs/02.png" alt="img">
+        </figure>
+        <div class="testimonial-card__info">
+            <h5 class="testimonial-card__name">John Doe</h5>
+            <span class="testimonial-card__designation">CEO, Company</span>
+        </div>
+    </div>
+</div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+    <div class="testimonial-card__body">
+        <div class="testimonial-card__quote">
+            <svg width="32" height="34" viewBox="0 0 32 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3.66933 0C7.87917 0 10.5528 1.21745 11.6907 3.65234C9.472 19.5455 7.56617 27.4922 5.97333 27.4922H3.66933C1.22317 27.4922 0 21.095 0 8.30083V5.44537C0.455168 1.81511 1.67816 0 3.66933 0ZM27.3067 5.44537C30.4355 6.3307 32 7.28256 32 8.30083C27.904 14.8086 25.5147 23.065 24.832 33.0703L23.6373 34H22.528C19.3992 34 17.8347 30.3255 17.8347 22.9766C19.3707 11.2891 22.528 5.44537 27.3067 5.44537Z" fill="currentColor"></path>
+            </svg> 
+
+        </div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </div>
+    <div class="testimonial-card__footer">
+        <figure>
+            <img src="assets/images/thumbs/03.png" alt="img">
+        </figure>
+        <div class="testimonial-card__info">
+            <h5 class="testimonial-card__name">John Doe</h5>
+            <span class="testimonial-card__designation">CEO, Company</span>
+        </div>
+    </div>
+</div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+    <div class="testimonial-card__body">
+        <div class="testimonial-card__quote">
+            <svg width="32" height="34" viewBox="0 0 32 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3.66933 0C7.87917 0 10.5528 1.21745 11.6907 3.65234C9.472 19.5455 7.56617 27.4922 5.97333 27.4922H3.66933C1.22317 27.4922 0 21.095 0 8.30083V5.44537C0.455168 1.81511 1.67816 0 3.66933 0ZM27.3067 5.44537C30.4355 6.3307 32 7.28256 32 8.30083C27.904 14.8086 25.5147 23.065 24.832 33.0703L23.6373 34H22.528C19.3992 34 17.8347 30.3255 17.8347 22.9766C19.3707 11.2891 22.528 5.44537 27.3067 5.44537Z" fill="currentColor"></path>
+            </svg> 
+
+        </div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </div>
+    <div class="testimonial-card__footer">
+        <figure>
+            <img src="assets/images/thumbs/04.png" alt="img">
+        </figure>
+        <div class="testimonial-card__info">
+            <h5 class="testimonial-card__name">John Doe</h5>
+            <span class="testimonial-card__designation">CEO, Company</span>
+        </div>
+    </div>
+</div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+    <div class="testimonial-card__body">
+        <div class="testimonial-card__quote">
+            <svg width="32" height="34" viewBox="0 0 32 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3.66933 0C7.87917 0 10.5528 1.21745 11.6907 3.65234C9.472 19.5455 7.56617 27.4922 5.97333 27.4922H3.66933C1.22317 27.4922 0 21.095 0 8.30083V5.44537C0.455168 1.81511 1.67816 0 3.66933 0ZM27.3067 5.44537C30.4355 6.3307 32 7.28256 32 8.30083C27.904 14.8086 25.5147 23.065 24.832 33.0703L23.6373 34H22.528C19.3992 34 17.8347 30.3255 17.8347 22.9766C19.3707 11.2891 22.528 5.44537 27.3067 5.44537Z" fill="currentColor"></path>
+            </svg> 
+
+        </div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </div>
+    <div class="testimonial-card__footer">
+        <figure>
+            <img src="assets/images/thumbs/05.png" alt="img">
+        </figure>
+        <div class="testimonial-card__info">
+            <h5 class="testimonial-card__name">John Doe</h5>
+            <span class="testimonial-card__designation">CEO, Company</span>
+        </div>
+    </div>
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== Testimonials Section End ==========================-->
+    <!--==========================  Faq Section Start  ==========================-->
+<div class="faq-section my-80">
+    <div class="container">
+        <div class="row gy-5 justify-content-between">
+            <div class="col-xxl-5 col-lg-6">
+                <div class="d-grid align-content-between h-100">
+                    <div class="section-title">
+                        <h2 class="section-title__title">Got any questions? We’ve got answers</h2>
+                        <p class="section-title__desc">
+                            Find quick and clear answers to the most common questions about our products and services —
+                            all in one place.
+                        </p>
+                    </div>
+                    <div class="faq-cta mt-60">
+                        <div class="faq-cta__text">
+                            <h5 class="mb-2">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 1.75C13.4892 1.75 14.9255 1.78112 16.2754 1.83887L16.3418 1.8418C17.509 1.89169 18.4719 1.93277 19.2588 2.0918C20.0995 2.26171 20.7921 2.57464 21.4023 3.18945C22.6167 4.41312 22.6298 5.95045 22.71 8.22363C22.7359 8.95905 22.75 9.72053 22.75 10.5C22.75 11.2795 22.7359 12.0409 22.71 12.7764C22.6298 15.0495 22.6167 16.5869 21.4023 17.8105C20.7921 18.4254 20.0995 18.7383 19.2588 18.9082C18.4718 19.0672 17.5091 19.1083 16.3418 19.1582L16.2754 19.1611C15.5355 19.1928 14.7696 19.2165 13.9834 19.2314C13.1863 19.2466 12.9733 19.2607 12.7988 19.3271C12.6239 19.3938 12.4615 19.5198 11.873 20.0244L9.69336 21.8936C9.4251 22.1236 9.08286 22.25 8.72949 22.25C7.91249 22.2498 7.25022 21.5875 7.25 20.7705V19.1396C6.26419 19.0959 5.43456 19.0483 4.74121 18.9082C3.90049 18.7383 3.20788 18.4254 2.59766 17.8105C1.38331 16.5869 1.37023 15.0495 1.29004 12.7764C1.26409 12.0409 1.25 11.2795 1.25 10.5C1.25 9.72053 1.26409 8.95905 1.29004 8.22363C1.37023 5.95046 1.38331 4.41312 2.59766 3.18945C3.20788 2.57464 3.90049 2.26171 4.74121 2.0918C5.52815 1.93277 6.49097 1.89169 7.6582 1.8418L7.72461 1.83887C9.0745 1.78112 10.5108 1.75 12 1.75ZM11.9912 14C11.4389 14 10.9912 14.4477 10.9912 15C10.9912 15.5523 11.4389 16 11.9912 16H12L12.1025 15.9951C12.6067 15.9438 13 15.5177 13 15C13 14.4823 12.6067 14.0562 12.1025 14.0049L12 14H11.9912ZM12 5C10.067 5 8.5 6.567 8.5 8.5C8.5 9.05228 8.94772 9.5 9.5 9.5C10.0523 9.5 10.5 9.05228 10.5 8.5C10.5 7.67157 11.1716 7 12 7C12.8284 7 13.5 7.67157 13.5 8.5C13.5 9.11961 13.1241 9.65417 12.584 9.88281C11.9315 10.159 11 10.8475 11 12C11 12.5523 11.4477 13 12 13C12.5503 13 12.9959 12.5554 12.999 12.0059C13.0011 11.9986 13.0111 11.9767 13.0449 11.9385C13.1075 11.8677 13.2187 11.7859 13.3633 11.7246C14.617 11.1939 15.5 9.95098 15.5 8.5C15.5 6.567 13.933 5 12 5Z" fill="hsl(var(--black))"></path>
+                                </svg>
+                                Still have a question?
+                            </h5>
+                            <p>If you didn’t find your answers.</p>
+                        </div>
+                        <div class="faq-cta__btn">
+                            <a href="contact.html" class="btn btn--base">
+                                Contact Us
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 ">
+                <div class="accordion custom--accordion" id="accordionFaq">
+
+                    <div class="accordion-item wow fadeInUp">
+                        <h2 class="accordion-header" id="headingOne1">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne1" aria-expanded="true" aria-controls="collapseOne1">
+                                <span class="text--base fw-bold me-2">(1)</span> What is ClassiLab?
+                            </button>
+                        </h2>
+                        <div id="collapseOne1" class="accordion-collapse collapse show" aria-labelledby="headingOne1" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                <p class="text">
+                                    ClassiLab is a modern classified ads platform that allows users to easily buy, sell,
+                                    and promote products or services across multiple categories with a secure and
+                                    user-friendly experience.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item wow fadeInUp">
+                        <h2 class="accordion-header" id="headingOne2">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne2" aria-expanded="false" aria-controls="collapseOne2">
+                               <span class="text--base fw-bold me-2">(2)</span> What types of ads can I post on ClassiLab?
+                            </button>
+                        </h2>
+                        <div id="collapseOne2" class="accordion-collapse collapse" aria-labelledby="headingOne2" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                <p class="text">
+                                    You can post ads for products, services, jobs, real estate, vehicles, electronics,
+                                    and many more categories, making ClassiLab suitable for both individuals and
+                                    businesses.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item wow fadeInUp">
+                        <h2 class="accordion-header" id="headingOne3">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne3" aria-expanded="false" aria-controls="collapseOne3">
+                               <span class="text--base fw-bold me-2">(3)</span> Is posting an ad on ClassiLab free?
+                            </button>
+                        </h2>
+                        <div id="collapseOne3" class="accordion-collapse collapse" aria-labelledby="headingOne3" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                <p class="text">
+                                    Yes, posting ads on ClassiLab is completely free. Optional premium features like
+                                    featured ads and boosted listings are available for increased visibility.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item wow fadeInUp">
+                        <h2 class="accordion-header" id="headingOne4">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne4" aria-expanded="false" aria-controls="collapseOne4">
+                               <span class="text--base fw-bold me-2">(4)</span> How do I create and publish an ad?
+                            </button>
+                        </h2>
+                        <div id="collapseOne4" class="accordion-collapse collapse" aria-labelledby="headingOne4" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                <p class="text">
+                                    Sign up or log in, select a category, add your ad details such as title,
+                                    description,
+                                    images, and price, then publish. Your ad goes live instantly after submission.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item wow fadeInUp">
+                        <h2 class="accordion-header" id="headingOne5">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne5" aria-expanded="false" aria-controls="collapseOne5">
+                               <span class="text--base fw-bold me-2">(5)</span> How can I get more views on my ads?
+                            </button>
+                        </h2>
+                        <div id="collapseOne5" class="accordion-collapse collapse" aria-labelledby="headingOne5" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                <p class="text">
+                                    Use clear images, detailed descriptions, choose the correct category,
+                                    and upgrade to featured or promoted ads to reach more potential buyers.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--==========================  Faq Section End  ==========================-->
+    <!--==========================  Call-to-action Section Start  ==========================-->
+<section class="call-to-action my-80">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="call-to-action__content bg--base bg-img" data-background-image="assets/images/thumbs/bg.svg"> 
+                    <div class="call-to-action__content-left">
+                        <h2>Do you have something to sell?</h2>
+                        <p>Post, edit &amp; sell effortlessly with our user-friendly platform. Whether you're selling a car, house, or any other item, our platform makes.</p>
+                        <div class="mt-4 pt-2">
+                            <a href="contact.html" class="btn btn--white ">Post Ad Now</a>
+                        </div>
+                    </div>
+                    <div class="call-to-action__content-right">
+                        <img src="assets/images/thumbs/action.png" alt="action" class="img-fluid"> 
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--==========================  Call-to-action Section End  ==========================--> 
+
+
+    
+
+    
+
+</main>
+<!-- Footer -->
+<!-- ==================== Footer Start Here ==================== -->
+<footer class="footer-area">
+    <div class="pb-60 pt-120">
+        <div class="container">
+            <div class="row justify-content-center gy-5">
+                <div class="col-xl-4 col-lg-6 col-md-6">
+                    <div class="footer-item">
+                        <div class="footer-item__logo">
+                            <a href="index.html"> <img src="assets/images/logo/logo-white.png" alt=""></a>
+                        </div>
+                        <p class="footer-item__desc"> 
+                            Empowering creators, marketers, and businesses with AI-driven writing and SEO optimization tools. Create smarter, ClassiLab.
+                        </p> 
+                        <ul class="social-list">
+                            <li class="social-list__item"><a href="https://www.facebook.com" class="social-list__link flex-center"><i class="fab fa-facebook-f"></i></a> </li>
+                            <li class="social-list__item"><a href="https://www.twitter.com" class="social-list__link flex-center active"> <i class="fa-brands fa-x-twitter"></i></a></li>
+                            <li class="social-list__item"><a href="https://www.linkedin.com" class="social-list__link flex-center"> <i class="fab fa-linkedin-in"></i></a></li>
+                            <li class="social-list__item"><a href="https://www.pinterest.com" class="social-list__link flex-center"> <i class="fab fa-instagram"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-2 col-md6 col-sm-6 col-xsm-6">
+                    <div class="footer-item">
+                        <h5 class="footer-item__title">Useful Link</h5>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item"><a href="index.html" class="footer-menu__link">Home </a></li>
+                            <li class="footer-menu__item"><a href="about.html" class="footer-menu__link">About Us </a></li>
+                            <li class="footer-menu__item"><a href="#" class="footer-menu__link">Ads </a></li>
+                            <li class="footer-menu__item"><a href="faq.html" class="footer-menu__link">FAQ</a></li> 
+                        </ul>
+                    </div>
+                </div>
+
+
+                <div class="col-xl-2 col-md-6 col-sm-6 col-xsm-6">
+                    <div class="footer-item">
+                        <h5 class="footer-item__title">Use Case</h5>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item">
+                                <a href="contact.html" class="footer-menu__link">Contact</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Privacy Policy</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Terms of Service</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Security Policy</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-6 col-md-6">
+                    <div class="footer-item newsletter-footer ms-xl-5"> 
+                        <h5 class="footer-item__title">Subscribe news latter</h5>
+                        <span class="footer-item__desc">Subscribe to our newsletter to receive the latest news and updates.</span>
+                        <form action="#">
+                            <div class="input-group input--group">
+                                <input type="search" class="form-control form--control" placeholder="Search...">
+                                <button class="input-group-text" type="submit">
+                                    <i class="fa-regular fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer Top End-->
+    <!-- bottom Footer -->
+    <div class="container">
+        <div class="bottom-footer">
+            <div class="row gy-3">
+                <div class="col-md-12 text-center">
+                    <p class="bottom-footer-text"> © Copyright 2026 . All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- ==================== Footer End Here ==================== -->
+
+        <!-- Jquery js -->
+        <script src="assets/js/jquery-3.7.1.min.js"></script> 
+        <!-- Bootstrap Bundle Js -->
+        <script src="assets/js/boostrap.bundle.min.js"></script> 
+        <!-- Sticky Sidebar -->
+        <script src="assets/js/sticky-sidebar.min.js"></script>
+        <!-- Swiper js -->
+        <script src="assets/js/swiper-bundle.min.js"></script>
+        <!-- Fancybox -->
+        <script src="assets/js/fancybox.umd.js"></script> 
+        <!-- Select2 -->
+        <script src="assets/js/select2.min.js"></script>  
+        <!-- Odometer js -->
+        <script src="assets/js/odometer.min.js"></script> 
+
+        <!-- main js -->
+        <script src="assets/js/main.js"></script>
+    
+</body></html>

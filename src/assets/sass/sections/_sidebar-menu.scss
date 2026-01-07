@@ -1,0 +1,246 @@
+/* ================================= Dashboard Fulid Sidebar Css Start =========================== */
+
+.dashboard {
+  .sidebar-logo {
+    margin-bottom: 16px;
+
+    img {
+      max-width: 132px;
+    }
+  }
+
+  .sidebar-menu {
+    width: var(--sidebar-w);
+    flex-shrink: 0;
+    padding: 20px;
+    background-color: hsl(var(--section-two-bg));
+    border-radius: 10px;
+    box-shadow: 0 0 10px 0 hsl(var(--white) / 0.05);
+    border: 1px solid hsl(var(--black) / 0.1);
+    transition: 0.2s linear;
+
+    .dropdown-menu {
+      left: 0 !important;
+      right: auto !important;
+    }
+
+    &::-webkit-scrollbar {
+      width: 3px;
+      height: 3px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background-color: hsl(var(--black) / 0.15);
+    }
+
+    //=========== Sidebar Show hide Css Start =======
+    &.show-sidebar {
+      transform: translateX(0);
+    }
+
+    @include lg-screen {
+      transform: translateX(-100%);
+      z-index: 9992;
+      border-radius: 0;
+    }
+
+    &__close {
+      position: absolute;
+      top: 8px;
+      right: 16px;
+      color: hsl(var(--body-color));
+      font-size: 1.25rem;
+      transition: 0.2s linear;
+      cursor: pointer;
+      z-index: 9;
+
+      &:active {
+        top: 14px;
+      }
+
+      &:hover,
+      &:focus {
+        background-color: hsl(var(--white));
+        border-color: hsl(var(--white));
+        color: hsl(var(--base));
+      }
+    }
+
+    &__profile {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid hsl(var(--black) / 0.1);
+      &__thumb {
+        width: 48px;
+        height: 48px;
+        overflow: hidden;
+        border-radius: 50%;
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+      &__info {
+        flex: 1;
+        &-text {
+          font-size: 12px;
+          font-weight: 600;
+          margin-bottom: 4px;
+        }
+        &-name {
+          margin-bottom: 0;
+        }
+      }
+    }
+    //=========== Sidebar Show hide Css End =======
+    &-list {
+      &__item {
+        &.active {
+          > a {
+            background: hsl(var(--base));
+            color: hsl(var(--black));
+          }
+        }
+
+        &.has-dropdown {
+          &.active {
+            > a {
+              color: hsl(var(--base));
+
+              &:after {
+                transform: rotate(90deg);
+                right: 18px;
+                color: hsl(var(--base));
+              }
+            }
+          }
+
+          > a {
+            &:after {
+              position: absolute;
+              content: "\f105";
+              font-family: "Font Awesome 5 Free";
+              font-weight: 900;
+              display: inline-block;
+              font-style: normal;
+              font-variant: normal;
+              right: 16px;
+              top: 14px;
+              transition: 0.1s linear;
+              color: hsl(var(--body-color));
+              @include fs-14;
+            }
+          }
+        }
+      }
+
+      &__link {
+        display: flex;
+        align-items: center;
+        position: relative;
+        padding: 12px 11px;
+        width: 100%;
+        color: hsl(var(--body-color) / 0.8);
+        font-weight: 500;
+        border-radius: 6px;
+        line-height: 1;
+        gap: 12px;
+        font-size: rem(14px);
+
+        &.log-out {
+          background-color: hsl(var(--danger) / 0.15);
+          color: hsl(var(--danger));
+
+          &:hover {
+            background-color: hsl(var(--danger));
+            color: hsl(var(--white));
+          }
+        }
+
+        &:hover {
+          background-color: hsl(var(--base));
+          color: hsl(var(--black));
+        }
+
+        &.active {
+          color: hsl(var(--base));
+        }
+
+        .icon {
+          display: flex;
+        }
+      }
+    }
+  }
+
+  // Sidebar Menu End
+
+  // Sidebar Submenu Start
+  .sidebar-submenu {
+    display: none;
+
+    &.open-submenu {
+      display: block;
+    }
+
+    &-list {
+      padding: 5px 0;
+
+      &__item {
+        margin-bottom: 6px;
+
+        &.active {
+          > a {
+            color: hsl(var(--base));
+            background-color: hsl(var(--base) / 0.06);
+          }
+        }
+      }
+
+      &__link {
+        padding: 12px 15px;
+        display: block;
+        color: hsl(var(--body-color));
+        color: #6b717e;
+        font-weight: 500;
+        @include fs-15;
+        margin-left: 20px;
+        border-radius: 5px;
+        position: relative;
+        padding-left: 25px;
+
+        &::before {
+          position: absolute;
+          content: "";
+          left: 10px;
+          top: 50%;
+          transform: translateY(-50%);
+          width: 10px;
+          height: 10px;
+          background-color: transparent;
+          border: 1px solid hsl(var(--black) / 0.4);
+          border-radius: 50%;
+        }
+
+        &:hover {
+          background-color: hsl(var(--base) / 0.04);
+        }
+
+        .icon {
+          margin-right: 8px;
+          @include fs-15;
+          text-align: center;
+          border-radius: 4px;
+        }
+      }
+    }
+  }
+
+  // Sidebar Submenu End
+}
+
+/* ================================= Dashboard Fulid Sidebar Css End =========================== */

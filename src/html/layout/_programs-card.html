@@ -1,0 +1,17 @@
+<div class="programs-card animate">
+    <div class="programs-card__img">
+        <img src="@@img" alt="Programs Image">
+    </div>
+    <div class="programs-card__content">
+        <h5 class="programs-card__title">@@title</h5>
+        <p class="programs-card__desc">
+            @@desc
+        </p>
+        @@if (list && list.length) {
+        <ul>
+            @@for (var i = 0; i < list.length; i++) { <li>${list[i]}</li>
+                }
+        </ul>
+        }
+    </div>
+</div>

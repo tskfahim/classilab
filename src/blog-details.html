@@ -1,0 +1,437 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title> Html Template</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Fontasosome -->
+  <link rel="stylesheet" href="assets/css/fontasosome.min.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <!-- fancybox -->
+  <link rel="stylesheet" href="assets/css/fancybox.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Odometer -->
+  <link rel="stylesheet" href="assets/css/odometer.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+  
+  <!--==================== Overlay Start ====================-->
+  <div class="body-overlay"></div>
+  <!--==================== Overlay End ====================-->
+
+  <!--==================== Sidebar Overlay End ====================-->
+  <div class="sidebar-overlay"></div>
+  <!--==================== Sidebar Overlay End ====================-->
+
+  <!-- ==================== Scroll to Top start ==================== --> 
+  <div class="progress-wrap">
+    <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+      <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
+    </svg>
+  </div>
+  <!-- ==================== Scroll to Top End Here ==================== -->
+
+  
+<!-- ==================== Header Start Here ==================== -->
+<header class="header" id="header" data-direction="top">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand logo-wrapper" href="index.html">
+                <img src="assets/images/logo/logo-w.png" alt="Logo" class="img-fluid">
+            </a>
+            <div class="d-flex align-items-center gap-2 order-1">
+                <a href="#" class="btn btn--sm btn--white"><i class="fa-solid fa-plus"></i> Post Ad</a>
+                <button class="navbar-toggler btn btn--base btn--sm btn--icon" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                        <a class="navbar-brand logo-wrapper" href="index.html">
+                            <img src="assets/images/logo/logo-white.png" alt="Logo" class="img-fluid">
+                        </a>
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <div class="navbar-nav justify-content-center flex-grow-1">
+                        <ul class="navbar-nav nav_list">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="categories.html">All Ads</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="navbar-nav justify-content-end me-lg-3">
+                        <ul class="navbar-nav nav_list">
+                            <li class="nav-item">
+                                <div class="dropdown lang-box">
+                                    <button class="lang-box-btn" data-bs-toggle="dropdown">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M7 8.37931H11.5M17 8.37931H14.5M11.5 8.37931H14.5M11.5 8.37931V7M14.5 8.37931C13.9725 10.2656 12.8679 12.0487 11.6071 13.6158M8.39286 17C9.41205 16.0628 10.5631 14.9134 11.6071 13.6158M11.6071 13.6158C10.9643 12.8621 10.0643 11.6426 9.80714 11.0909M11.6071 13.6158L13.5357 15.6207"></path>
+                                            <path d="M2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12Z"></path>
+                                        </svg>
+                                        <span class="text">English</span>
+                                    </button>
+                                    <ul class="dropdown-menu dropdown-menu-end">
+                                        <li class="lang-box-item">
+                                            <a href="#" class="lang-box-link">
+                                                <div class="thumb">
+                                                    <img src="assets/images/language/en.png" alt="img">
+                                                </div>
+                                                <span class="text">English</span>
+                                            </a>
+                                        </li>
+                                        <li class="lang-box-item">
+                                            <a href="#" class="lang-box-link">
+                                                <div class="thumb">
+                                                    <img src="assets/images/language/in.png" alt="img">
+                                                </div>
+                                                <span class="text">Hindi</span>
+                                            </a>
+                                        </li>
+                                        <li class="lang-box-item">
+                                            <a href="#" class="lang-box-link">
+                                                <div class="thumb">
+                                                    <img src="assets/images/language/bn.png" alt="img">
+                                                </div>
+                                                <span class="text">Bangla</span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="login.html">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M15.5 10.5C15.5 8.567 13.933 7 12 7C10.067 7 8.5 8.567 8.5 10.5C8.5 12.433 10.067 14 12 14C13.933 14 15.5 12.433 15.5 10.5Z"></path>
+                                        <path d="M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12Z"></path>
+                                        <path d="M18 20C18 16.6863 15.3137 14 12 14C8.68629 14 6 16.6863 6 20"></path>
+                                    </svg>
+                                    <span>Login</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<!-- ==================== Header End Here ==================== -->
+<main>
+    <!-- ==================== Breadcrumb Start Here ==================== -->
+<section class="breadcrumb">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-12">
+                <div class="breadcrumb__wrapper">
+                    <ul class="breadcrumb__list">
+                        <li class="breadcrumb__item"><a href="index.html" class="breadcrumb__link">Home</a> </li>
+                        <li class="breadcrumb__item">/</li>
+                        <li class="breadcrumb__item"> <span class="breadcrumb__item-text"> Blog Details </span> </li>
+                    </ul>
+                    <h2 class="breadcrumb__title"> Blog Details</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ==================== Breadcrumb End Here ==================== -->
+
+
+
+    <!-- ==================== Blog Start Here ==================== -->
+    <section class="blog-detials my-120">
+        <div class="container">
+            <div class="row gy-5 justify-content-center">
+                <div class="col-xl-12 col-lg-12">
+                    <div class="blog-details">
+                        <div class="blog-details__thumb mb-5">
+                            <img src="assets/images/thumbs/blog-details.png" class="fit-image" alt="">
+                            <div class="blog-details__inside-content">
+                                <div class="inner-container">
+                                    <h2 class="">Best Recovery Techniques After an Intense Workout</h2>
+                                    <p class="mg-bottom-0">Amet sed risus id feugiat malesuada eu quam risus quam dolor
+                                        neque felis nisl eget venenatis pellentesque est rhoncus arcu malesuada eu
+                                        tincidunt.</p>
+                                </div>
+                                <div class="blog-details__inside-date">
+                                    <span class="blog-date">Nov 10, 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="blog-details__content">
+                            <h4>Introduction</h4>
+                            <p>Mi tincidunt elit, id quisque ligula ac diam, amet. Vel etiam suspendisse morbi eleifend
+                                faucibus eget vestibulum felis. Dictum quis montes, sit sit. Tellus aliquam enim urna,
+                                etiam. Mauris posuere vulputate arcu amet, vitae nisi, tellus tincidunt. At feugiat
+                                sapien varius id.</p>
+                            <p>Eget quis mi enim, leo lacinia pharetra, semper. Eget in volutpat mollis at volutpat
+                                lectus velit, sed auctor. Porttitor fames arcu quis fusce augue enim. Quis at habitant
+                                diam at. Suscipit tristique risus, at donec. In turpis vel et quam imperdiet. Ipsum
+                                molestie aliquet sodales id est ac volutpat. </p>
+                            <div class="blog-content-gap"></div>
+                            <blockquote>
+                                “In a world older and more complete than ours they move finished and complete, gifted
+                                with extensions of the senses we have lost or never attained, living by voices we shall
+                                never hear.”
+                                <footer>— Olivia Rhye, Product Designer</footer>
+                            </blockquote>
+                            <div class="blog-content-gap"></div>
+
+                            <h5>Software and tools</h5>
+                            <p>Pharetra morbi libero id aliquam elit massa integer tellus. Quis felis aliquam
+                                ullamcorper porttitor. Pulvinar ullamcorper sit dictumst ut eget a, elementum eu.
+                                Maecenas est morbi mattis id in ac pellentesque ac.</p>
+                            <div class="blog-content-gap"></div>
+
+                            <h5>Other resources</h5>
+                            <p>Sagittis et eu at elementum, quis in. Proin praesent volutpat egestas sociis sit lorem
+                                nunc nunc sit. Eget diam curabitur mi ac. Auctor rutrum lacus malesuada massa ornare et.
+                                Vulputate consectetur ac ultrices at diam dui eget fringilla tincidunt. Arcu sit
+                                dignissim massa erat cursus vulputate gravida id. Sed quis auctor vulputate hac
+                                elementum gravida cursus dis.</p>
+                            <ol>
+                                <li>Lectus id duis vitae porttitor enim gravida morbi.</li>
+                                <li>Eu turpis posuere semper feugiat volutpat elit, ultrices suspendisse. Auctor vel in
+                                    vitae placerat.</li>
+                                <li>Suspendisse maecenas ac donec scelerisque diam sed est duis purus.</li>
+                            </ol>
+                            <div class="blog-content-gap"></div>
+
+                            <p>Lectus leo massa amet posuere. Malesuada mattis non convallis quisque. Libero sit et
+                                imperdiet bibendum quisque dictum vestibulum in non. Pretium ultricies tempor non est
+                                diam. Enim ut enim amet amet integer cursus. Sit ac commodo pretium sed etiam turpis
+                                suspendisse at.</p>
+                            <p>Tristique odio senectus nam posuere ornare leo metus, ultricies. Blandit duis ultricies
+                                vulputate morbi feugiat cras placerat elit. Aliquam tellus lorem sed ac. Montes, sed
+                                mattis pellentesque suscipit accumsan. Cursus viverra aenean magna risus elementum
+                                faucibus molestie pellentesque. Arcu ultricies sed mauris vestibulum.</p>
+                        </div>
+                        <div class="blog-details__share">
+                            <div class="blog-post-author">
+                                <div class="blog-post-author__thumb">
+                                    <img src="assets/images/thumbs/01.png" class="fit-image" alt="author">
+                                </div>
+                                <div class="blog-post-author__content">
+                                    <h6 class="blog-post-author__title">Olivia Rhye</h6>
+                                    <p class="blog-post-author__desc">Product Designer, Untitled</p>
+                                </div>
+                            </div>
+
+                            <ul class="social-list">
+                                <li class="social-list__item">
+                                    <a href="https://www.facebook.com" class="social-list__link flex-center"><i class="fa-regular fa-clone"></i> <span>Copy link</span></a>
+                                </li>
+                                <li class="social-list__item">
+                                    <a href="https://www.twitter.com" class="social-list__link flex-center active"> <i class="fab fa-twitter"></i></a>
+                                </li>
+                                <li class="social-list__item">
+                                    <a href="https://www.linkedin.com" class="social-list__link flex-center"> <i class="fab fa-linkedin-in"></i></a>
+                                </li>
+                                <li class="social-list__item">
+                                    <a href="https://www.pinterest.com" class="social-list__link flex-center"> <i class="fab fa-instagram"></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== Blog End Here ==================== -->
+
+    <!-- ==================== Blog Start Here ==================== -->
+<section class="blog my-120">
+    <div class="container">
+        <div class="d-flex flex-wrap gap-4 justify-content-between align-items-end">
+            <div class="section-title">
+                <h2 class="section-title__title">Latest Articles <span class="d-block">Blog</span></h2>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <a href="blog.html" class="btn btn--base">View All</a>
+            </div>
+        </div> 
+        <div class="row mt-60 gy-4 justify-content-center">
+            <div class="col-lg-4 col-md-6">
+                <div class="blog-item">
+    <div class="blog-item__thumb">
+        <a href="blog-details.html" class="blog-item__thumb-link">
+            <img src="assets/images/thumbs/blog1.png" class="fit-image" alt="">
+        </a>
+    </div>
+    <div class="blog-item__content">
+        <ul class="text-list flex-align gap-3">
+            <li class="text-list__item fs-14"> <span class="text-list__item-icon fs-12 me-1 text--base">
+                    <span class="custom--badge badge--base bg--base">Workout</span>
+            </span></li>
+            <li class="text-list__item fs-14"> <span class="text-list__item-icon fs-12 me-1 text--base"><i class="fas fa-calendar-alt"></i></span> 18 Jun 2022</li>
+        </ul>
+        <h4 class="blog-item__title"><a href="blog-details.html" class="blog-item__title-link">Best Recovery Techniques After an Intense Workout</a></h4>
+    </div>
+</div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="blog-item">
+    <div class="blog-item__thumb">
+        <a href="blog-details.html" class="blog-item__thumb-link">
+            <img src="assets/images/thumbs/blog2.png" class="fit-image" alt="">
+        </a>
+    </div>
+    <div class="blog-item__content">
+        <ul class="text-list flex-align gap-3">
+            <li class="text-list__item fs-14"> <span class="text-list__item-icon fs-12 me-1 text--base">
+                    <span class="custom--badge badge--base bg--base">Excersice</span>
+            </span></li>
+            <li class="text-list__item fs-14"> <span class="text-list__item-icon fs-12 me-1 text--base"><i class="fas fa-calendar-alt"></i></span> 18 Jun 2022</li>
+        </ul>
+        <h4 class="blog-item__title"><a href="blog-details.html" class="blog-item__title-link">How to Stay Consistent with Your Fitness Routine</a></h4>
+    </div>
+</div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="blog-item">
+    <div class="blog-item__thumb">
+        <a href="blog-details.html" class="blog-item__thumb-link">
+            <img src="assets/images/thumbs/blog3.png" class="fit-image" alt="">
+        </a>
+    </div>
+    <div class="blog-item__content">
+        <ul class="text-list flex-align gap-3">
+            <li class="text-list__item fs-14"> <span class="text-list__item-icon fs-12 me-1 text--base">
+                    <span class="custom--badge badge--base bg--base">Weight Loss</span>
+            </span></li>
+            <li class="text-list__item fs-14"> <span class="text-list__item-icon fs-12 me-1 text--base"><i class="fas fa-calendar-alt"></i></span> 18 Jun 2022</li>
+        </ul>
+        <h4 class="blog-item__title"><a href="blog-details.html" class="blog-item__title-link">Strength vs. Cardio: Which Should You Prioritize?</a></h4>
+    </div>
+</div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ==================== Blog End Here ==================== -->
+
+</main>
+<!-- Footer -->
+<!-- ==================== Footer Start Here ==================== -->
+<footer class="footer-area">
+    <div class="pb-60 pt-120">
+        <div class="container">
+            <div class="row justify-content-center gy-5">
+                <div class="col-xl-4 col-lg-6 col-md-6">
+                    <div class="footer-item">
+                        <div class="footer-item__logo">
+                            <a href="index.html"> <img src="assets/images/logo/logo-white.png" alt=""></a>
+                        </div>
+                        <p class="footer-item__desc"> 
+                            Empowering creators, marketers, and businesses with AI-driven writing and SEO optimization tools. Create smarter, ClassiLab.
+                        </p> 
+                        <ul class="social-list">
+                            <li class="social-list__item"><a href="https://www.facebook.com" class="social-list__link flex-center"><i class="fab fa-facebook-f"></i></a> </li>
+                            <li class="social-list__item"><a href="https://www.twitter.com" class="social-list__link flex-center active"> <i class="fa-brands fa-x-twitter"></i></a></li>
+                            <li class="social-list__item"><a href="https://www.linkedin.com" class="social-list__link flex-center"> <i class="fab fa-linkedin-in"></i></a></li>
+                            <li class="social-list__item"><a href="https://www.pinterest.com" class="social-list__link flex-center"> <i class="fab fa-instagram"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-2 col-md6 col-sm-6 col-xsm-6">
+                    <div class="footer-item">
+                        <h5 class="footer-item__title">Useful Link</h5>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item"><a href="index.html" class="footer-menu__link">Home </a></li>
+                            <li class="footer-menu__item"><a href="about.html" class="footer-menu__link">About Us </a></li>
+                            <li class="footer-menu__item"><a href="#" class="footer-menu__link">Ads </a></li>
+                            <li class="footer-menu__item"><a href="faq.html" class="footer-menu__link">FAQ</a></li> 
+                        </ul>
+                    </div>
+                </div>
+
+
+                <div class="col-xl-2 col-md-6 col-sm-6 col-xsm-6">
+                    <div class="footer-item">
+                        <h5 class="footer-item__title">Use Case</h5>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item">
+                                <a href="contact.html" class="footer-menu__link">Contact</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Privacy Policy</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Terms of Service</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Security Policy</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-6 col-md-6">
+                    <div class="footer-item newsletter-footer ms-xl-5"> 
+                        <h5 class="footer-item__title">Subscribe news latter</h5>
+                        <span class="footer-item__desc">Subscribe to our newsletter to receive the latest news and updates.</span>
+                        <form action="#">
+                            <div class="input-group input--group">
+                                <input type="search" class="form-control form--control" placeholder="Search...">
+                                <button class="input-group-text" type="submit">
+                                    <i class="fa-regular fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer Top End-->
+    <!-- bottom Footer -->
+    <div class="container">
+        <div class="bottom-footer">
+            <div class="row gy-3">
+                <div class="col-md-12 text-center">
+                    <p class="bottom-footer-text"> © Copyright 2026 . All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- ==================== Footer End Here ==================== -->
+
+        <!-- Jquery js -->
+        <script src="assets/js/jquery-3.7.1.min.js"></script> 
+        <!-- Bootstrap Bundle Js -->
+        <script src="assets/js/boostrap.bundle.min.js"></script> 
+        <!-- Sticky Sidebar -->
+        <script src="assets/js/sticky-sidebar.min.js"></script>
+        <!-- Swiper js -->
+        <script src="assets/js/swiper-bundle.min.js"></script>
+        <!-- Fancybox -->
+        <script src="assets/js/fancybox.umd.js"></script> 
+        <!-- Select2 -->
+        <script src="assets/js/select2.min.js"></script>  
+        <!-- Odometer js -->
+        <script src="assets/js/odometer.min.js"></script> 
+
+        <!-- main js -->
+        <script src="assets/js/main.js"></script>
+    
+</body></html>

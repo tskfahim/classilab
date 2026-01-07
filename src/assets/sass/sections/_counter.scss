@@ -1,0 +1,93 @@
+/* ======================  Counter Start  ======================*/
+.counter-section {
+    .section-title {
+        max-width: 500px;
+        &__title {
+            font-size: clamp(1.5rem, 1.0833rem + 1.3333vw, 2.3rem);
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+    }
+}
+
+.counter-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    // background-color: hsl(var(--base));
+    border-radius: 15px;
+    padding: 30px;
+    @include sm-screen {
+        padding: 0px;
+    }
+}
+
+.counter-item {
+    text-align: center; 
+    padding: 30px 20px; 
+    position: relative;
+    z-index: 1;
+
+    &::after,
+    &::before {
+        content: "";
+        position: absolute;
+        right: 0;
+        top: 0;
+        width: 1px;
+        height: 100%;
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, hsl(var(--black)) 100%);
+        z-index: 1;
+    } 
+    &::after {
+        width: 100%;
+        height: 1px;
+        background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, hsl(var(--black)) 100%);
+    }
+
+
+    &:nth-child(1) {
+        &::after {
+            display: none;
+        }
+    }
+
+    &:nth-child(2) {
+        &::before,
+        &::after {
+            display: none;
+        } 
+    }
+
+    &:nth-child(3) {
+        &::before {
+            background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, hsl(var(--black)) 100%);
+        }
+    }
+
+    &:nth-child(4) {
+        &::after {
+            background: linear-gradient(-1deg, rgba(0, 0, 0, 0) 0%, hsl(var(--black)) 100%);
+        }
+        &::before {
+            display: none;
+        }
+    }
+    
+    &__title {
+        margin-bottom: 0;
+        font-size: clamp(1.5rem, 1.0833rem + 1.3333vw, 2.25rem);
+        font-weight: 600;
+        color: hsl(var(--black));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1px;
+    }
+    &__subtitle {
+        color: hsl(var(--black)/.7);
+        font-size: 14px;
+    }
+}
+
+ 
+/* ======================  Counter End  ======================*/

@@ -1,0 +1,280 @@
+@@include('../layout/_template-top.html')
+@@include('../layout/_header.html')
+<main>
+    @@include('../layout/_breadcrumb.html', {
+    "breadcrumbText": "Profile"
+    })
+    <!--==========================   profile Start  ==========================-->
+    <section class="profile-section my-60">
+        <div class="container">
+            <div class="profile-box">
+                <div class="profile-content">
+                    <div class="profile-content__left">
+                        <figure class="position-relative">
+                            <img src="assets/images/thumbs/profile.png" alt="profile" class="rounded-3">
+                            <div class="position-absolute top-0 start-100 translate-middle"></div>
+                        </figure>
+                        <div class="profile-header__info d-grid align-items-stretch">
+                            <div>
+                                <h5 class="mb-2">John Doe</h5>
+                                <div class="d-flex flex-wrap gap-4">
+                                    <p><i class="fa-solid fa-user"></i>YOGA Teacher </p>
+                                    <p><i class="fa-solid fa-location-dot"></i> New York, USA</p>
+                                </div>
+                            </div>
+                            <div class="d-flex flex-wrap gap-3 mt-auto pt-3">
+                                <div class="profile_card border--success">
+                                    <div class="d-flex align-items-center gap-2">
+                                        <i class="fa-solid fa-arrow-trend-up text--success"></i>
+                                        <span class="fs-5 fw-bold"> 4,500$ </span>
+                                    </div>
+                                    <div class="fw-semobold fs-6 text-gray-400">Earnings</div>
+                                </div>
+                                <div class="profile_card border--danger">
+                                    <div class="d-flex align-items-center gap-2">
+                                        <i class="fa-solid fa-arrow-trend-down text--danger"></i>
+                                        <span class="fs-5 fw-bold"> 75</span>
+                                    </div>
+                                    <div class="fw-semobold fs-6 text-gray-400">Projects</div>
+                                </div>
+                                <div class="profile_card border--success">
+                                    <div class="d-flex align-items-center gap-2">
+                                        <i class="fa-solid fa-arrow-trend-up text--success"></i>
+                                        <span class="fs-5 fw-bold"> 60% </span>
+                                    </div>
+                                    <div class="fw-semobold fs-6 text-gray-400">Success Rate</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="profile-content__right">
+                        <div class="d-flex align-items-start gap-2">
+                            <button class="btn btn-outline--success btn--sm">Follow</button>
+                            <button class="btn btn--base btn--sm">Hire Me</button>
+                            <div class="dropdown">
+                                <button class="btn btn--base btn--sm" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="#"><i class="fa-solid fa-share"></i> Share Profile</a></li>
+                                    <li><a class="dropdown-item" href="#"><i class="fa-solid fa-heart"></i> Add to Favorites</a></li>
+                                    <li><a class="dropdown-item" href="#"><i class="fa-solid fa-ban"></i> Report Trainer</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-end flex-wrap gap-3 mt-auto">
+                            <a href="https://youtu.be/WOb4cj7izpE?si=cMI86lKDqQ13HtPm" class="btn btn--base" data-fancybox="video-gallery">
+                               <i class="fa-regular fa-circle-play"></i>
+                                Why Train with me?
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <ul class="nav profile-nav gap-1 mt-4" id="myTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="bio-tab" data-bs-toggle="tab" data-bs-target="#bio-tab-pane"
+                            type="button" role="tab" aria-controls="bio-tab-pane" aria-selected="true">Bio</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="experience-tab" data-bs-toggle="tab"
+                            data-bs-target="#experience-tab-pane" type="button" role="tab"
+                            aria-controls="experience-tab-pane" aria-selected="false">Experience</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="education-tab" data-bs-toggle="tab"
+                            data-bs-target="#education-tab-pane" type="button" role="tab"
+                            aria-controls="education-tab-pane" aria-selected="false">Education</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="review-tab" data-bs-toggle="tab" data-bs-target="#review-tab-pane"
+                            type="button" role="tab" aria-controls="review-tab-pane"
+                            aria-selected="false">Review</button>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="tab-content mt-4" id="myTabContent">
+
+                <!-- ================= BIO ================= -->
+                <div class="tab-pane w-100 fade show active" id="bio-tab-pane" role="tabpanel" aria-labelledby="bio-tab"
+                    tabindex="0">
+                    <h5 class="mb-3">About Christopher</h5>
+                    <div class="p-4 rounded-4 section-two-bg">
+                        <p><strong>Hi, I’m Christopher 👋</strong></p>
+                        <p>
+                            I'm a certified personal trainer with over <strong>20 years of professional
+                                experience</strong>.
+                            I’ve helped hundreds of clients become stronger, healthier, and more confident.
+                            My approach focuses on <strong>action, accountability, and consistency</strong> —
+                            the
+                            real
+                            drivers of sustainable results.
+                        </p>
+
+                        <p class="mt-3"><strong>My Key Strengths:</strong></p>
+                        <ul class="list-unstyled ms-3">
+                            <li><i class="fa-solid fa-check"></i> Injury prevention & recovery</li>
+                            <li><i class="fa-solid fa-check"></i> Weight management & long-term fat loss</li>
+                            <li><i class="fa-solid fa-check"></i> Sports performance conditioning</li>
+                            <li><i class="fa-solid fa-check"></i> Habit building & lifestyle transformation</li>
+                            <li><i class="fa-solid fa-check"></i> Nutrition coaching for busy individuals</li>
+                        </ul>
+
+                        <p class="mt-3">
+                            My philosophy is simple: <strong>the effort you put in today creates the version of
+                                you
+                                tomorrow</strong>.
+                            My coaching gives you the structure, accountability, and tools needed to build real,
+                            lasting
+                            progress.
+                        </p>
+
+                        <p class="mt-3">
+                            If you’re ready to stop chasing quick fixes and start building a healthier, stronger
+                            future,
+                            I’d love to guide you.
+                        </p>
+                    </div>
+                    <br>
+                    <div class="empty p-4 rounded-4 section-two-bg text-center">
+                        <svg width="150" height="150" viewBox="0 0 448 384" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M80 96C84.2435 96 88.3131 94.3143 91.3137 91.3137C94.3143 88.3131 96 84.2435 96 80C96 75.7565 94.3143 71.6869 91.3137 68.6863C88.3131 65.6857 84.2435 64 80 64C75.7565 64 71.6869 65.6857 68.6863 68.6863C65.6857 71.6869 64 75.7565 64 80C64 84.2435 65.6857 88.3131 68.6863 91.3137C71.6869 94.3143 75.7565 96 80 96Z"
+                                fill="black" fill-opacity="0.35" />
+                            <path
+                                d="M160 80C160 75.7565 158.314 71.6869 155.314 68.6863C152.313 65.6857 148.243 64 144 64C140.836 64 137.742 64.9384 135.111 66.6965C132.48 68.4546 130.429 70.9534 129.218 73.8771C128.007 76.8007 127.69 80.0177 128.307 83.1214C128.925 86.2251 130.449 89.0761 132.686 91.3137C134.924 93.5513 137.775 95.0752 140.879 95.6926C143.982 96.3099 147.199 95.9931 150.123 94.7821C153.047 93.5711 155.545 91.5203 157.304 88.8891C159.062 86.2579 160 83.1645 160 80Z"
+                                fill="black" fill-opacity="0.35" />
+                            <path
+                                d="M432 0H16C11.7565 0 7.68687 1.68571 4.68629 4.68629C1.68571 7.68688 0 11.7565 0 16V368C0 372.243 1.68571 376.313 4.68629 379.314C7.68687 382.314 11.7565 384 16 384H208C212.243 384 216.313 382.314 219.314 379.314C222.314 376.313 224 372.243 224 368C224 363.757 222.314 359.687 219.314 356.686C216.313 353.686 212.243 352 208 352H32V32H416V64H208C203.757 64 199.687 65.6857 196.686 68.6863C193.686 71.6869 192 75.7565 192 80C192 84.2435 193.686 88.3131 196.686 91.3137C199.687 94.3143 203.757 96 208 96H416V144C416 148.243 417.686 152.313 420.686 155.314C423.687 158.314 427.757 160 432 160C436.243 160 440.313 158.314 443.314 155.314C446.314 152.313 448 148.243 448 144V16C448 11.7565 446.314 7.68688 443.314 4.68629C440.313 1.68571 436.243 0 432 0Z"
+                                fill="black" fill-opacity="0.35" />
+                            <path
+                                d="M144 160C144 155.757 142.314 151.687 139.314 148.686C136.313 145.686 132.243 144 128 144C119.513 144 111.374 147.371 105.373 153.373C99.3714 159.374 96 167.513 96 176V192C96 196.243 94.3143 200.313 91.3137 203.314C88.3131 206.314 84.2435 208 80 208C75.7565 208 71.6869 209.686 68.6863 212.686C65.6857 215.687 64 219.757 64 224C64 228.243 65.6857 232.313 68.6863 235.314C71.6869 238.314 75.7565 240 80 240C84.2435 240 88.3131 241.686 91.3137 244.686C94.3143 247.687 96 251.757 96 256V272C96 280.487 99.3714 288.626 105.373 294.627C111.374 300.629 119.513 304 128 304C132.243 304 136.313 302.314 139.314 299.314C142.314 296.313 144 292.243 144 288C144 283.757 142.314 279.687 139.314 276.686C136.313 273.686 132.243 272 128 272V256C127.973 244.18 123.587 232.786 115.68 224C123.587 215.214 127.973 203.82 128 192V176C132.243 176 136.313 174.314 139.314 171.314C142.314 168.313 144 164.243 144 160Z"
+                                fill="black" fill-opacity="0.35" />
+                            <path
+                                d="M224 192C224 187.757 222.314 183.687 219.314 180.686C216.313 177.686 212.243 176 208 176H192C187.757 176 183.687 177.686 180.686 180.686C177.686 183.687 176 187.757 176 192C176 196.243 177.686 200.313 180.686 203.314C183.687 206.314 187.757 208 192 208H208C212.243 208 216.313 206.314 219.314 203.314C222.314 200.313 224 196.243 224 192Z"
+                                fill="black" fill-opacity="0.35" />
+                            <path
+                                d="M192 240C188.836 240 185.742 240.938 183.111 242.696C180.48 244.455 178.429 246.953 177.218 249.877C176.007 252.801 175.69 256.018 176.307 259.121C176.925 262.225 178.449 265.076 180.686 267.314C182.924 269.551 185.775 271.075 188.879 271.693C191.982 272.31 195.199 271.993 198.123 270.782C201.047 269.571 203.545 267.52 205.304 264.889C207.062 262.258 208 259.165 208 256C208 251.757 206.314 247.687 203.314 244.686C200.313 241.686 196.243 240 192 240Z"
+                                fill="black" fill-opacity="0.35" />
+                            <path
+                                d="M336 160C313.848 160 292.194 166.569 273.776 178.875C255.358 191.182 241.002 208.674 232.525 229.139C224.048 249.605 221.83 272.124 226.152 293.85C230.474 315.576 241.141 335.532 256.804 351.196C272.468 366.859 292.424 377.526 314.15 381.848C335.876 386.17 358.395 383.952 378.861 375.475C399.326 366.998 416.818 352.642 429.125 334.224C441.431 315.806 448 294.152 448 272C448 242.296 436.2 213.808 415.196 192.804C394.192 171.8 365.704 160 336 160ZM336 352C320.177 352 304.71 347.308 291.554 338.518C278.398 329.727 268.145 317.233 262.09 302.615C256.035 287.997 254.45 271.911 257.537 256.393C260.624 240.874 268.243 226.62 279.431 215.431C290.62 204.243 304.874 196.624 320.393 193.537C335.911 190.45 351.997 192.035 366.615 198.09C381.233 204.145 393.727 214.398 402.518 227.554C411.308 240.71 416 256.177 416 272C416 293.217 407.571 313.566 392.569 328.569C377.566 343.571 357.217 352 336 352Z"
+                                fill="black" fill-opacity="0.35" />
+                            <path
+                                d="M371.36 236.64C369.873 235.14 368.103 233.95 366.153 233.138C364.204 232.325 362.112 231.907 360 231.907C357.888 231.907 355.797 232.325 353.847 233.138C351.897 233.95 350.127 235.14 348.64 236.64L336 249.44L323.36 236.64C320.347 233.627 316.261 231.935 312 231.935C307.739 231.935 303.653 233.627 300.64 236.64C297.627 239.653 295.935 243.739 295.935 248C295.935 252.261 297.627 256.347 300.64 259.36L313.44 272L300.64 284.64C297.627 287.653 295.935 291.739 295.935 296C295.935 300.261 297.627 304.347 300.64 307.36C303.653 310.373 307.739 312.065 312 312.065C316.261 312.065 320.347 310.373 323.36 307.36L336 294.56L348.64 307.36C350.132 308.852 351.903 310.035 353.852 310.843C355.801 311.65 357.89 312.065 360 312.065C362.11 312.065 364.199 311.65 366.148 310.843C368.097 310.035 369.868 308.852 371.36 307.36C372.852 305.868 374.035 304.097 374.843 302.148C375.65 300.199 376.065 298.11 376.065 296C376.065 293.89 375.65 291.801 374.843 289.852C374.035 287.903 372.852 286.132 371.36 284.64L358.56 272L371.36 259.36C372.86 257.873 374.05 256.103 374.862 254.153C375.675 252.203 376.093 250.112 376.093 248C376.093 245.888 375.675 243.797 374.862 241.847C374.05 239.897 372.86 238.127 371.36 236.64Z"
+                                fill="black" fill-opacity="0.35" />
+                        </svg>
+                        <h6 class="mt-2">No Bio Found</h6>
+                    </div>
+                </div>
+
+                <!-- ================= EXPERIENCE ================= -->
+                <div class="tab-pane w-100 fade" id="experience-tab-pane" role="tabpanel"
+                    aria-labelledby="experience-tab" tabindex="0">
+                    <h5 class="mb-3">Professional Experience</h5>
+                    <div class="p-4 rounded-4 section-two-bg">
+                        <div class="mb-4 w-100">
+                            <h6 class="fw-medium mb-1">Senior Personal Trainer – FitnessPro Gym</h6>
+                            <p class="mb-1">2015 – Present | New York, USA</p>
+                            <p class="mb-0">
+                                Lead trainer specializing in performance coaching, weight-loss transformations,
+                                and
+                                injury recovery.
+                            </p>
+                        </div>
+
+                        <!-- Experience item -->
+                        <div class="mb-4">
+                            <h6 class="fw-medium mb-1">Strength & Conditioning Coach – Athletic Center NY</h6>
+                            <p class="mb-1">2010 – 2015</p>
+                            <p class="mb-0">
+                                Worked with athletes to improve agility, endurance, and competition performance.
+                            </p>
+                        </div>
+
+                        <!-- Experience item -->
+                        <div class="mb-4">
+                            <h6 class="fw-medium mb-1">Private Personal Trainer</h6>
+                            <p class="mb-1">2005 – 2010</p>
+                            <p class="mb-0">
+                                Helped clients develop custom fitness programs for lifestyle improvement and
+                                rehabilitation.
+                            </p>
+                        </div>
+
+                        <!-- Empty box design if no more items -->
+                        <div class="border rounded p-4 text-center bg-white">
+                            <span>More experience details coming soon...</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ================= EDUCATION ================= -->
+                <div class="tab-pane w-100 fade" id="education-tab-pane" role="tabpanel" aria-labelledby="education-tab"
+                    tabindex="0">
+                    <h5 class="mb-3">Education & Certifications</h5>
+
+                    <div class="p-4 rounded-4 section-two-bg">
+                        <div class="mb-3">
+                            <h6 class="fw-medium mb-1">Certified Personal Trainer (CPT)</h6>
+                            <p class="mb-0">National Academy of Sports Medicine (NASM)</p>
+                        </div>
+
+                        <div class="mb-3">
+                            <h6 class="fw-medium mb-1">Sports Nutrition Specialist</h6>
+                            <p class="mb-0">International Sports Sciences Association (ISSA)</p>
+                        </div>
+
+                        <div class="mb-3">
+                            <h6 class="fw-medium mb-1">Bachelor’s Degree in Exercise Science</h6>
+                            <p class="mb-0">New York University</p>
+                        </div>
+
+                        <!-- Empty box design -->
+                        <div class="border rounded p-4 text-center bg-white mt-4">
+                            <span>More educational achievements coming soon...</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ================= REVIEW ================= -->
+                <div class="tab-pane w-100 fade" id="review-tab-pane" role="tabpanel" aria-labelledby="review-tab"
+                    tabindex="0">
+                    <h5 class="mb-3">Client Reviews</h5>
+
+                    <div class="p-4 rounded-4 section-two-bg">
+                        <!-- Review item -->
+                        <div class="border rounded-3 p-3 mb-3 bg-white">
+                            <h6 class="fw-medium mb-1">Sarah Johnson</h6>
+                            <p class="text-warning mb-1">★★★★★</p>
+                            <p class="mb-0">
+                                “Christopher completely transformed my fitness journey. His guidance and accountability
+                                made all the difference.”
+                            </p>
+                        </div>
+
+                        <!-- Review item -->
+                        <div class="border rounded-3 p-3 mb-3 bg-white">
+                            <h6 class="fw-medium mb-1">Michael Lee</h6>
+                            <p class="text-warning mb-1">★★★★★</p>
+                            <p class="mb-0">
+                                “I lost 18kg in 6 months! His nutrition and workout structure are next level.”
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!--==========================  profile End  ==========================-->
+
+    @@include('../sections/_gallery.html')
+
+    @@include('../sections/_blog.html')
+
+</main>
+<!-- Footer -->
+@@include('../layout/_footer.html')
+@@include('../layout/_template-bottom.html')

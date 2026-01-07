@@ -1,0 +1,303 @@
+/* ======================= Header Start Here ======================= */
+
+.header {
+  width: 100%;
+  position: absolute;
+  z-index: 5;
+  top: 0px;
+  padding: 25px 0;
+
+  &.fixed-header {
+    position: fixed;
+    animation: slide-down 0.8s;
+    transition: 0.3s linear;
+    background-color: hsl(var(--base) / 0.8);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    top: 0;
+    padding: 10px 0;
+    z-index: 100;
+  }
+
+  @include md-screen {
+    max-height: 100vh;
+    padding: 10px 0;
+    position: absolute;
+    top: 0px;
+    left: 0;
+    right: 0;
+    z-index: 999;
+
+    &::-webkit-scrollbar {
+      width: 5px;
+      height: 5px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      border-radius: 0px;
+    }
+  }
+
+  .navbar {
+    padding: 0 !important;
+
+    &-brand {
+      padding-top: 0;
+      padding-bottom: 0;
+    }
+
+    &-toggler {
+      &.header-button {
+        border-color: transparent;
+        color: hsl(var(--white));
+        background: transparent !important;
+        padding: 0 !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        transition: 0.15s ease-in-out;
+        width: auto;
+        font-size: 2.5rem;
+
+        &:focus {
+          box-shadow: none !important;
+        }
+
+        &[aria-expanded="true"] i::before {
+          content: "\f00d";
+        }
+      }
+    }
+  }
+
+  .navbar-brand {
+    min-width: 188px;
+    @include lg-screen {
+      min-width: auto;
+      margin-right: 0;
+    }
+  }
+
+  .navbar-nav {
+    //! Works Only for large screens
+    @media screen and (min-width: 992px) {
+      padding-top: 0;
+      padding-bottom: 0;
+      gap: 10px;
+      align-items: center;
+
+      .nav-item {
+        position: relative;
+
+        .nav-link {
+          @include fs-16;
+          font-weight: 500;
+          padding: 0;
+          margin: 0 15px;
+          position: relative;
+          cursor: pointer;
+          color: hsl(var(--white));
+          .nav-item__icon {
+            transition: 0.3s;
+            @include fs-13;
+            margin-left: 2px;
+          }
+          &.active,
+          &:hover {
+            color: hsl(var(--white));
+            border-radius: 5px;
+
+            &::before {
+              width: 100%;
+              left: 0;
+              transition: 0.3s;
+            }
+
+            .nav-item__icon {
+              transform: rotate(180deg);
+              transition: 0.2s;
+            }
+
+            & + :is(.dropdown-menu) {
+              visibility: visible;
+              opacity: 1;
+              top: 100% !important;
+              transform: scaleY(1);
+            }
+          }
+        }
+      }
+    }
+
+    @include md-screen {
+      margin-top: 0px;
+      margin-bottom: 10px;
+
+      .nav-item {
+        display: block;
+        position: relative;
+        text-align: left;
+        margin: 0;
+
+        &:last-child > .nav-link {
+          border-bottom: 0;
+        }
+
+        .nav-link {
+          margin-bottom: 8px;
+          padding: 10px 10px 10px 0 !important;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          margin: 0 !important;
+          border-bottom: 1px solid hsl(var(--white) / 0.15);
+          color: hsl(var(--white));
+
+          &::before {
+            display: none;
+          }
+
+          &.show {
+            &[aria-expanded="true"] {
+              color: hsl(var(--base)) !important;
+
+              i {
+                transform: rotate(180deg);
+              }
+            }
+          }
+        }
+
+        .dropdown-menu {
+          box-shadow: none;
+          border-radius: 2px;
+          width: 100%;
+          margin: 0px !important;
+          padding: 0 !important;
+          border: 0;
+          background-color: inherit;
+          overflow: hidden;
+
+          .dropdown-item {
+            padding: 10px 0px;
+            font-weight: 500;
+            @include fs-16;
+            color: hsl(var(--white));
+            border-bottom: 1px solid hsl(var(--white) / 0.2);
+            margin-left: 20px;
+            color: hsl(var(--white));
+
+            &:hover,
+            &:focus {
+              background-color: transparent;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.lang-box {
+  @include lg-screen {
+    margin-right: 0;
+    display: inline-block;
+    padding: 7px 20px;
+    border-radius: 6px;
+    border: 1px solid hsl(var(--border-color));
+    transition: all 0.15s ease-in-out;
+
+    &:hover {
+      background-color: hsl(var(--black) / 0.05);
+      color: hsl(var(--black));
+    }
+  }
+
+  &-btn {
+    color: hsl(var(--white));
+    display: flex;
+    gap: 6px;
+    align-items: center;
+  }
+
+  &-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 10px;
+    font-size: 0.9rem;
+    color: hsl(var(--heading-color));
+    font-weight: 600;
+    transition: all 0.15s ease-in-out;
+    border-radius: 6px;
+
+    &:hover {
+      background-color: hsl(var(--black) / 0.05);
+      color: hsl(var(--black));
+    }
+
+    .thumb {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+
+      img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+
+  .dropdown-menu {
+    top: 35px;
+  }
+}
+
+@keyframes slide-down {
+  0% {
+    opacity: 0;
+    transform: translateY(-150%);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.logo-wrapper {
+  img {
+    max-width: 150px;
+    max-height: 40px;
+
+    @include md-screen {
+      max-width: 120px;
+    }
+  }
+}
+
+.post-ad-btn {
+  background-color: hsl(var(--white));
+  color: hsl(var(--black));
+  &:hover {
+    background-color: hsl(var(--black));
+    color: hsl(var(--white));
+  }
+}
+
+.offcanvas {
+  --bs-offcanvas-bg: hsl(var(--black));
+  --bs-offcanvas-padding-x: 1.5rem;
+  --bs-offcanvas-height: 100vh;
+  height: var(--bs-offcanvas-height);
+}
+.navbar-toggler {
+  background-color: hsl(var(--base));
+  padding: 4px 7px;
+  outline: none !important;
+  box-shadow: none !important;
+}
+/* ======================= Header Css End =========================== */

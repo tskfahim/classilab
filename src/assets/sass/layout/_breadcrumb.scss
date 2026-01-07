@@ -1,0 +1,62 @@
+/* ====================== Breadcrumb Css Start ==================== */
+.breadcrumb {
+  position: relative;
+  z-index: 1;
+  padding: 155px 0 120px; 
+  margin: 0;
+  background-image: 
+    radial-gradient(circle 600px at 0% 20%, hsl(var(--base-l-400) / 0.2), transparent),
+    radial-gradient(circle 600px at 100% 0%, hsl(var(--base-two) / 0.2), transparent); 
+  background-color: hsl(var(--base));
+
+  @include md-screen {
+    padding: 115px 0 60px;
+  }
+
+  @include sm-screen {
+    padding: 105px 0 40px;
+  } 
+
+  &__wrapper {
+    text-align: start;
+  }
+
+  &__title {
+    margin-bottom: 10px;  
+    color: hsl(var(--white)); 
+    font-size: clamp(1rem, -0.1111rem + 3.5556vw, 3rem);
+    font-weight: 600;
+  }
+
+  &__list {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: hsl(var(--base));
+    backdrop-filter: blur(5px);
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+  }
+
+  &__item { 
+    padding: 0 5px;
+    font-weight: 400;
+    @include fs-16;
+
+    &-text {
+      color: hsl(var(--white));
+    }
+  }
+
+  &__link {
+    color: hsl(var(--white));
+    font-weight: 500;
+
+    &:hover {
+      color: hsl(var(--white));
+    }
+  }
+}
+
+/* ====================== Breadcrumb Css End ==================== */

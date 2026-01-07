@@ -1,0 +1,68 @@
+/* ================================= Pagination Css Start =========================== */
+.pagination {
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 56px;
+
+  @include lg-screen {
+    margin-top: 48px;
+  }
+
+  @include md-screen {
+    margin-top: 40px;
+  }
+
+  @include sm-screen {
+    margin-top: 32px;
+  }
+
+  .page-item {
+    &.active {
+      .page-link {
+        background-color: hsl(var(--base));
+        color: hsl(var(--black));
+        border-color: hsl(var(--base));
+      }
+    }
+
+    .page-link { 
+      border: none;
+      margin: 0 5px;
+      border-radius: 5px;
+      height: 35px;
+      width: 35px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: transparent;
+      font-weight: 500;
+      padding: 0;
+      color: hsl(var(--body-color));
+
+      &:hover {
+        background-color: hsl(var(--base));
+        color: hsl(var(--black));
+        border-color: hsl(var(--base));
+      }
+
+      &:focus {
+        box-shadow: none;
+      }
+    }
+  }
+}
+.pagination-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid hsl(var(--body-color)/.1);
+  padding-top: 20px;
+  margin-top: 40px;
+  gap: 20px;
+  .pagination {
+    margin-top: 0;
+  }
+}
+
+/* ================================= Pagination Css End =========================== */

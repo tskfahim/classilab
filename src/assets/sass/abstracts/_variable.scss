@@ -1,0 +1,89 @@
+// /* Font Family*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+/* ========================= Css Variables Start ======================== */
+:root {
+  /* Font Family */
+  --heading-font: 'Open Sans', sans-serif;
+  --body-font: 'Inter', sans-serif;
+
+  /* ========================= Theme Color Start ============================= */
+  /* Base Color */
+  @include colorVariable(--base, #249190, 15); 
+  // @include colorVariable(--base, #30c28a, 15); 
+  @include colorVariable(--base-two, #FFC800, 15); 
+
+  /* ========================= Theme Color End ============================= */
+
+  /* ========================= Color Variables Start =========================== */
+  // White Color
+  @include colorVariable(--white, #ffffff, 5);
+
+  // Black Color
+  @include colorVariable(--black, #000, 5);
+
+  // Dark Color
+  @include colorVariable(--dark, #000);
+
+  // Body Color
+  @include colorVariable(--body-color, #000);
+
+  // heading-color
+  @include colorVariable(--heading-color, #000);
+
+  //Border Color
+  @include colorVariable(--border-color, #eee);
+
+  // Body Background
+  @include colorVariable(--body-bg, #fff);
+
+  // Section Background
+  @include colorVariable(--section-bg, #222222);
+
+  // Section Two Background
+  @include colorVariable(--section-two-bg, #f7f7f7);
+
+  --background-color: var(--black);
+
+  /* ================================ Box Shadow Start =============================== */
+  // Header Box shadow
+  --header-box-shadow: 0px -1px 15px 3px hsl(var(--white) / 0.3);
+  // Mobile bottom fix menu box shadow
+  --mobile-box-shadow: 0px -1px 5px 0px hsl(var(--black) / 0.92);
+  // Card box shadow
+  --box-shadow: 0px 2px 15px hsl(var(--black) / 0.05);
+  /* ================================ Box Shadow End =============================== */
+
+  /* ============================== Bootstrap Modifier Start ============================== */
+  /* Primary Color */
+  @include colorVariable(--primary, #0007cc, 5);
+
+  /* Secondary Color */
+  @include colorVariable(--secondary, #6d767e, 5);
+
+  /* Success Color */
+  @include colorVariable(--success, #1bcc00, 5);
+
+  /* Danger Color */
+  @include colorVariable(--danger, #fb4646, 5);
+
+  /* Warning Color */
+  @include colorVariable(--warning, #eb9c00, 5);
+
+  /* Info Color */
+  @include colorVariable(--info, #00bbff, 5);
+
+  /* ============================== Bootstrap Modifier End ============================== */
+
+  /* ============================== Dark Mood Color Modify Start ============================== */
+  [data-theme='dark'] {
+    // Reverse White
+    @include colorVariable(--white, #101213);
+
+    // Reverse Black
+    @include colorVariable(--black, #f8fafc);
+  }
+
+  /* ============================== Dark Mood Color Modify End ============================== */
+}
+
+/* ========================= Css Variables End =========================== */

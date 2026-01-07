@@ -1,0 +1,131 @@
+/* =========================== Banner Section Start Here ========================= */
+.banner-section {
+  position: relative;
+  z-index: 1;
+  background-position: top center;
+  // background-color: hsl(var(--base));
+  // padding: 150px 0 80px;
+
+  // @include lg-screen {
+  // }
+
+  // @include md-screen {
+  // }
+
+  // @include msm-screen {
+  // }
+
+  &.bg-img {
+    @include md-screen {
+      object-fit: contain;
+    }
+  }
+
+  // background-image:
+  //   radial-gradient(circle 600px at 0% 20%, hsl(var(--base) / 0.2), transparent),
+  //   radial-gradient(circle 600px at 100% 0%, hsl(var(--base-two) / 0.4), transparent);
+}
+
+.banner-content {
+  &__title {
+    font-size: clamp(1.8rem, 1.0938rem + 3.5vw, 2.5rem);
+    font-weight: 700;
+    max-width: 550px;
+    color: hsl(var(--white));
+    margin-bottom: 20px;
+  }
+  &__subtitle {
+    max-width: 700px;
+    line-height: 1.5;
+    color: hsl(var(--white));
+    font-size: clamp(0.875rem, 0.6071rem + 0.8571vw, 1.1rem);
+  }
+  &__keyword {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px; 
+    a {
+      color: hsl(var(--white));
+      background-color: hsl(var(--base));
+      padding: 1px 8px;
+      border-radius: 3px;
+      font-size: 0.8rem;
+      &:hover {
+        background-color: hsl(var(--base-d-300));
+        color: hsl(var(--white));
+      }
+    }
+  }
+}
+
+// .banner-search {
+//   width: 440px;
+//   background-color: hsl(var(--white)/.6);
+//   backdrop-filter: blur(10px);
+//   border-radius: 10px;
+//   padding: 30px;
+//   .input--group {
+//     background-color: hsl(var(--white));
+//   }
+//   .select2-wrapper {
+//      --select2-bg-color: hsl(var(--white));
+//   }
+//   .select2-selection--single .select2-selection__arrow::after {
+//     content: "\f3c5";
+//     font-family: 'Font Awesome 6 Free';
+//     font-weight: 900;
+//     color: hsl(var(--black));
+//   }
+// }
+
+.banner-container {
+  --border-radius: 20px;
+  padding: 120px 100px 50px;
+  max-width: 1500px;
+  border-bottom-left-radius: var(--border-radius);
+  border-bottom-right-radius: var(--border-radius);
+  position: relative;
+  z-index: 1;
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, hsl(var(--black)/.6) 30%, transparent 100%);
+    z-index: -1;
+    border-bottom-left-radius: var(--border-radius);
+    border-bottom-right-radius: var(--border-radius); 
+  }
+
+  .input--group {
+    background-color: hsl(var(--white));
+  }
+  .select2-wrapper {
+    --select2-bg-color: hsl(var(--white));
+        min-width: 250px;
+  }
+  .select2-selection--single .select2-selection__arrow::after {
+    content: "\f3c5";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    color: hsl(var(--black)/.3);
+  }
+}
+
+.banner-search {
+  background-color: hsl(var(--white)/.5);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 50px;
+  .btn {
+    min-width: 140px;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+}
+
+/* =========================== Banner Section End Here ========================= */

@@ -1,0 +1,97 @@
+/* =========================== Accordion Css start ============================= */
+.custom--accordion {
+  background-color: hsl(var(--black) / 0.02);
+  border: 1px solid hsl(var(--border-color) / 0.6);
+  border-radius: 12px;
+  padding: 20px;
+  .accordion-item {
+    border: 1px solid hsl(var(--black) / 0.04);
+    background-color: transparent !important;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+
+    &:has(.accordion-button:not(.collapsed)) {
+      border-color: hsl(var(--base) / 0.4);
+    }
+    &:not(:last-child) {
+      margin-bottom: 15px;
+    }
+  }
+
+  .accordion-header {
+    line-height: 1;
+  }
+
+  .accordion-body {
+    padding: 20px;
+    padding-top: 10px;
+    .text {
+      color: hsl(var(--black) / 0.7);
+      @include msm-screen {
+        max-width: 100%;
+      }
+    }
+  }
+
+  &:first-of-type .accordion-button.collapsed {
+    border-radius: 5px;
+  }
+
+  &:last-of-type .accordion-button.collapsed {
+    border-radius: 5px;
+  }
+
+  .accordion-button {
+    background-color: transparent;
+    color: var(--heading-color);
+    @include fs-16;
+    padding: 20px;
+    font-weight: 600;
+
+    @include msm-screen {
+      padding: 13px;
+      padding-right: 30px;
+    }
+
+    &::after {
+      background-image: none;
+    }
+
+    &:focus {
+      box-shadow: none;
+    }
+
+    &:not(.collapsed) {
+      color: hsl(var(--black));
+      box-shadow: none;
+
+      &::after {
+        background-image: none;
+        color: hsl(var(--black));
+      }
+    }
+    &[aria-expanded="true"],
+    &[aria-expanded="false"] {
+      &::after {
+        font-family: "Line Awesome Free";
+        font-weight: 900;
+        content: "\f068";
+        display: inline-block;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        right: 15px;
+        height: unset;
+        color: hsl(var(--base));
+      }
+    }
+    &[aria-expanded="false"] {
+      &::after {
+        content: "\f067";
+        color: hsl(var(--black));
+      }
+    }
+  }
+}
+/* ================================= Accordion Css End =========================== */

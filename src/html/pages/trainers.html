@@ -1,0 +1,395 @@
+@@include('../layout/_template-top.html')
+@@include('../layout/_header.html')
+<main>
+    @@include('../layout/_breadcrumb.html', {
+    "breadcrumbText": "All Trainers"
+    })
+    <!--==========================  trainers Section Start  ==========================-->
+    <section class="trainers-section my-120">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3">
+                    <div class="filters-sidebar pe-xl-4">
+                        <button class="filter-closs d-lg-none"><i class="fa-solid fa-xmark"></i></button>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="mb-0">Filters</h5>
+                            <button class="clear-filter">Clear all</button>
+                        </div>
+                        <div class="filters-category d-grid gap-3">
+                            <form action="#">
+                                <div class="input-group input--group">
+                                    <input type="search" class="form-control form--control form--control-sm"
+                                        placeholder="Search...">
+                                    <button class="input-group-text" type="submit">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                    </button>
+                                </div>
+                            </form>
+
+                            <div class="filters-category__content">
+                                <div class="price-range mb-1">
+                                    <div class="align-items-center d-flex align-items-center gap-2">
+                                        <input type="number" step="any" class="w-40 form-control form--control" min="0"
+                                            name="min_price" value="48" disabled="disabled">
+                                        <span class="w-20 text-center">-</span>
+                                        <input type="number" step="any" class="w-40 form-control form--control" min="0"
+                                            name="max_price" value="159" disabled="disabled">
+                                    </div>
+                                </div>
+                                <div id="slider-range" class="custom--slider"></div>
+                            </div>
+
+                            <div class="filters-category__content">
+                                <label for="all-category" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input" id="all-category" checked>
+                                    All Category
+                                </label>
+                                <label for="football-trainer" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input" id="football-trainer">
+                                    Football
+                                </label>
+
+                                <label for="bolibol-trainer" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input" id="bolibol-trainer">
+                                    Bolibol
+                                </label>
+
+                                <label for="baseball-trainer" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input" id="baseball-trainer">
+                                    Baseball
+                                </label>
+
+                                <label for="cricket-trainer" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input" id="cricket-trainer">
+                                    Cricket
+                                </label>
+
+                                <label for="badminton-trainer" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input" id="badminton-trainer">
+                                    Badminton
+                                </label>
+
+                                <label for="table-tennis-trainer" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input" id="table-tennis-trainer">
+                                    Table Tennis
+                                </label>
+
+                                <label for="bodybuilding-trainer" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input" id="bodybuilding-trainer">
+                                    Bodybuilding and Competing
+                                </label>
+
+                                <label for="bootcamp-trainer" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input" id="bootcamp-trainer">
+                                    Bootcamp
+                                </label>
+
+                                <label for="cardic-rehabilitation-trainer" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input" id="cardic-rehabilitation-trainer">
+                                    Cardic Rehabilitation
+                                </label>
+
+                                <label for="crossfit-trainer" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input" id="crossfit-trainer">
+                                    Crossfit
+                                </label>
+
+                                <label for="endurance-training-trainer" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input" id="endurance-training-trainer">
+                                    Endurance Training
+                                </label>
+
+                                <label for="functional-and-core-training-trainer" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input"
+                                        id="functional-and-core-training-trainer">
+                                    Functional and Core Training
+                                </label>
+
+                                <label for="group-bootcamp-trainer" class="flex-align gap-2 form--check">
+                                    <input type="checkbox" class="form-check-input" id="group-bootcamp-trainer">
+                                    Group Bootcamp
+                                </label>
+
+                            </div>
+
+                            <div class="filters-category__content">
+
+                                <ul class="list rating-list product-widget__rating">
+                                    <li>
+                                        <div class="form--check">
+                                            <input class="form-check-input rating" name="rating" value="" type="radio"
+                                                id="star-0" checked>
+                                            <label class="form-check-label" for="star-0">All Products</label>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="form--check">
+                                            <input class="form-check-input rating" name="rating" value="5" type="radio"
+                                                id="star-5">
+                                            <label class="form-check-label" for="star-5">
+                                                <ul class="rating-list list--row">
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                </ul>
+                                            </label>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="form--check">
+                                            <input class="form-check-input rating" name="rating" value="4" type="radio"
+                                                id="star-4">
+                                            <label class="form-check-label" for="star-4">
+                                                <ul class="rating-list list--row">
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item empty-start"><i class="fas fa-star"></i></li>
+                                                </ul>
+                                                <span class="rating-label">and Up</span>
+                                            </label>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="form--check">
+                                            <input class="form-check-input rating" name="rating" value="3" type="radio"
+                                                id="star-3">
+                                            <label class="form-check-label" for="star-3">
+                                                <ul class="rating-list list--row">
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item empty-start"><i
+                                                            class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item empty-start"><i
+                                                            class="fas fa-star"></i></li>
+                                                </ul>
+                                                <span class="rating-label">and Up</span>
+                                            </label>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="form--check">
+                                            <input class="form-check-input rating" name="rating" value="2" type="radio"
+                                                id="star-2">
+                                            <label class="form-check-label" for="star-2">
+                                                <ul class="rating-list list--row">
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item empty-start"><i
+                                                            class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item empty-start"><i
+                                                            class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item empty-start"><i
+                                                            class="fas fa-star"></i></li>
+                                                </ul>
+                                                <span class="rating-label">and Up</span>
+                                            </label>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="form--check">
+                                            <input class="form-check-input rating" name="rating" value="1" type="radio"
+                                                id="star-1">
+                                            <label class="form-check-label" for="star-1">
+                                                <ul class="rating-list list--row">
+                                                    <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item empty-start"><i
+                                                            class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item empty-start"><i
+                                                            class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item empty-start"><i
+                                                            class="fas fa-star"></i></li>
+                                                    <li class="rating-list__item empty-start"><i
+                                                            class="fas fa-star"></i></li>
+                                                </ul>
+                                                <span class="rating-label">and Up</span>
+                                            </label>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-9">
+                    <div class="product-category-header d-flex justify-content-between align-items-center">
+                        <div class="product-category-header__left">
+                            <div class="d-flex align-items-center gap-2">
+                                <button class="product-filter-arrow-btn d-lg-none">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        class="lucide lucide-list-filter-plus-icon lucide-list-filter-plus">
+                                        <path d="M10 18h4"></path>
+                                        <path d="M11 6H3"></path>
+                                        <path d="M15 6h6"></path>
+                                        <path d="M18 9V3"></path>
+                                        <path d="M7 12h8"></path>
+                                    </svg>
+                                </button>
+                                <p>Showing 0 of 100</p>
+                            </div>
+                        </div>
+                        <div class="product-category-header__right">
+                            <div class="dropdown">
+                                <button class="product-sort-by" data-bs-toggle="dropdown" aria-expanded="true">
+                                    Sort by <i class="fa-solid fa-angle-down"></i>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu--custom dropdown-menu-end">
+                                    <li><a class="dropdown-item active" href="#">Sports</a></li>
+                                    <li><a class="dropdown-item" href="#">Fitness</a></li>
+                                    <li><a class="dropdown-item" href="#">Yoga</a></li>
+                                    <li><a class="dropdown-item" href="#">Dance</a></li>
+                                    <li><a class="dropdown-item" href="#">Others</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row gy-5 mt-0">
+                        <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6">
+                            @@include("../layout/_job-card.html", {
+                            "img": "assets/images/thumbs/01.png",
+                            "title": "Sports Trainer",
+                            "name": "Jason Grima",
+                            "location": "New York, USA",
+                            "salary": "$5",
+                            })
+                        </div>
+                        <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6">
+                            @@include("../layout/_job-card.html", {
+                            "img": "assets/images/thumbs/02.png",
+                            "title": "Sports Trainer",
+                            "name": "Jason Grima",
+                            "location": "New York, USA",
+                            "salary": "$5",
+                            })
+                        </div>
+                        <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6">
+                            @@include("../layout/_job-card.html", {
+                            "img": "assets/images/thumbs/03.png",
+                            "title": "Sports Trainer",
+                            "name": "Jason Grima",
+                            "location": "New York, USA",
+                            "salary": "$5",
+                            })
+                        </div>
+                        <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6">
+                            @@include("../layout/_job-card.html", {
+                            "img": "assets/images/thumbs/02.png",
+                            "title": "Sports Trainer",
+                            "name": "Jason Grima",
+                            "location": "New York, USA",
+                            "salary": "$5",
+                            })
+                        </div>
+                        <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6">
+                            @@include("../layout/_job-card.html", {
+                            "img": "assets/images/thumbs/03.png",
+                            "title": "Sports Trainer",
+                            "name": "Jason Grima",
+                            "location": "New York, USA",
+                            "salary": "$5",
+                            })
+                        </div>
+                        <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6">
+                            @@include("../layout/_job-card.html", {
+                            "img": "assets/images/thumbs/01.png",
+                            "title": "Sports Trainer",
+                            "name": "Jason Grima",
+                            "location": "New York, USA",
+                            "salary": "$5",
+                            })
+                        </div>
+                        <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6">
+                            @@include("../layout/_job-card.html", {
+                            "img": "assets/images/thumbs/01.png",
+                            "title": "Sports Trainer",
+                            "name": "Jason Grima",
+                            "location": "New York, USA",
+                            "salary": "$5",
+                            })
+                        </div>
+                        <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6">
+                            @@include("../layout/_job-card.html", {
+                            "img": "assets/images/thumbs/03.png",
+                            "title": "Sports Trainer",
+                            "name": "Jason Grima",
+                            "location": "New York, USA",
+                            "salary": "$5",
+                            })
+                        </div>
+                        <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6">
+                            @@include("../layout/_job-card.html", {
+                            "img": "assets/images/thumbs/02.png",
+                            "title": "Sports Trainer",
+                            "name": "Jason Grima",
+                            "location": "New York, USA",
+                            "salary": "$5",
+                            })
+                        </div>
+                        <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6">
+                            @@include("../layout/_job-card.html", {
+                            "img": "assets/images/thumbs/01.png",
+                            "title": "Sports Trainer",
+                            "name": "Jason Grima",
+                            "location": "New York, USA",
+                            "salary": "$5",
+                            })
+                        </div>
+                        <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6">
+                            @@include("../layout/_job-card.html", {
+                            "img": "assets/images/thumbs/03.png",
+                            "title": "Sports Trainer",
+                            "name": "Jason Grima",
+                            "location": "New York, USA",
+                            "salary": "$5",
+                            })
+                        </div>
+                        <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6">
+                            @@include("../layout/_job-card.html", {
+                            "img": "assets/images/thumbs/02.png",
+                            "title": "Sports Trainer",
+                            "name": "Jason Grima",
+                            "location": "New York, USA",
+                            "salary": "$5",
+                            })
+                        </div>
+                    </div>
+                    <div class="pagination-wrapper">
+                        <div class="pagination-title">Showing 1-12 of 24 results</div>
+                        <ul class="pagination">
+                            <li class="page-item">
+                                <a href="#" class="page-link">
+                                    <i class="fa-solid fa-chevron-left"></i>
+                                </a>
+                            </li>
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">3</a></li>
+                            <li class="page-item">
+                                <a href="#" class="page-link">
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--==========================  trainers Section End  ==========================-->
+    <!-- @@include('../sections/_about.html')
+    @@include('../sections/_team.html')
+    @@include('../sections/_pricing.html')
+    @@include('../sections/_faq.html') -->
+
+    @@include('../sections/_blog.html')
+
+</main>
+<!-- Footer -->
+@@include('../layout/_footer.html')
+@@include('../layout/_template-bottom.html')

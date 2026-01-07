@@ -1,0 +1,48 @@
+/* ================================= Social Icon Css Start =========================== */
+.social-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  
+
+  &__item {
+    margin-right: 10px;
+
+    &:last-child {
+      margin-right: 0;
+    }
+  }
+
+  &__link {
+    --social-with: 40px;
+    min-width: var(--social-with);
+    height: var(--social-with);
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+    transition: .3s;
+    cursor: pointer;
+    color: hsl(var(--white));
+    background-color: hsl(var(--white)/.15);
+
+    &.active,
+    &:hover,
+    &:focus {
+      background-color: hsl(var(--base));
+      color: hsl(var(--white)) !important;
+      border-color: hsl(var(--base)) !important;
+    }
+
+    @include sm-screen {
+      --social-with: 35px; 
+      @include fs-14;
+    }
+  }
+}
+
+/* ================================= Social Icon Css End ===========================  */

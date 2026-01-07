@@ -1,0 +1,53 @@
+/* ======================  Top-trainers Section Start  ======================*/
+.top-trainers-section {
+    .section-title {
+        span {
+            display: block;
+        }
+    }
+}
+.trainer-item {
+    background-color: hsl(var(--section-two-bg));
+    border-radius: 10px;
+    padding: 15px;
+    &__header {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        figure {
+            --job-card-img-radius: 5px;
+            --job-card-img: 65px; 
+            border: 2px solid hsl(var(--base));
+            border-radius: var(--job-card-img-radius);
+            width: var(--job-card-img);
+            height: var(--job-card-img);
+            img {
+                border-radius: var(--job-card-img-radius);
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+    }
+    &__title {
+        font-size: clamp(1rem, 0.6875rem + 1vw, 1.25rem);
+        margin-bottom: 8px;
+    }
+    &__address {
+        font-size: rem(14px);
+    }
+    &__content {
+        border-top: 1px solid hsl(var(--black)/.1);
+        padding-top: 15px;
+        margin-top: 15px;
+    }
+    &__subtitle {
+        font-size: clamp(1rem, 0.6875rem + 1vw, 1.25rem);
+        margin-bottom: 12px;
+    }
+    &__info {
+        font-weight: 500;
+        font-size: rem(14px);
+    }
+}
+/* ======================  Top-trainers Section End  ======================*/

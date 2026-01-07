@@ -1,0 +1,29 @@
+/* ======================  Works Section Start  ======================*/
+.works-section {
+    .section-title {
+        span {
+            display: block;
+        }
+    }
+}
+.works-items {
+    background: hsl(var(--section-two-bg));
+    border-radius: 12px;
+    padding: 30px;
+    height: 100%;
+    &__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 30px;
+        &-icon {
+            --icon-size: 100px;
+            width: var(--icon-size);
+            height: var(--icon-size); 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+}
+/* ======================  Works Section End  ======================*/

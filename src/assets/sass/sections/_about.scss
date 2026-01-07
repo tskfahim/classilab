@@ -1,0 +1,49 @@
+/* ======================  About Section Start  ======================*/
+.about-section {
+    .img-container {
+        display: inline-block;
+    }
+}
+.about-content {
+    &__List {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        @include sm-screen {
+            grid-template-columns: 1fr;
+        }
+        &-item {
+            background-color: hsl(var(--black) / 0.02);
+            border: 1px solid hsl(var(--border-color) / 0.6);
+            border-radius: 15px;
+            padding: 30px;
+            transition: all 0.3s ease-in-out;
+            &:hover {
+                border-color: hsl(var(--base) / 0.5);
+                background-color: hsl(var(--black) / 0.05);
+            }
+            &-icon {
+                --icon-wh: 75px;
+                background-color: hsl(var(--base) / 0.2); 
+                border-radius: 10px;
+                width: var(--icon-wh);
+                height: var(--icon-wh);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-bottom: 20px;
+                padding: 15px;
+            }
+            h6 {
+                font-size: clamp(1rem, 0.8611rem + 0.4444vw, 1.25rem);
+                font-weight: 600;
+                margin-top: 15px;
+            }
+            p {
+                margin-top: 24px;
+                color: hsl(var(--black)/.8);
+            }
+        }
+    }
+}
+/* ======================  About Section End  ======================*/

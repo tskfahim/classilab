@@ -1,0 +1,330 @@
+@@include('../layout/_template-top.html')
+@@include('../layout/_header.html')
+
+<main>
+    <section class="dashboard py-120">
+        <div class="container">
+            <div class="dashboard-wrapper">
+                @@include('../sections/_sidebar-menu.html')
+                <div class="dashboard-body">
+                    <div class="alert alert--info mb-4">
+                        <div class="alert__icon">
+                            <i class="fa-solid fa-circle-info"></i>
+                        </div>
+                        <div class="alert__content">
+                            <h6 class="alert__title">Tracking Update</h6>
+                            <p class="alert__desc">
+                                Shipment ID 654321 has departed from the sorting facility and is on its way to
+                                the delivery center
+                            </p>
+                        </div>
+                    </div>
+                    <div class="d-xl-none d-flex align-items-center justify-content-between flex-wrap">
+                        <button class="sidebar-control-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="feather feather-menu">
+                                <line x1="3" y1="12" x2="21" y2="12"></line>
+                                <line x1="3" y1="6" x2="21" y2="6"></line>
+                                <line x1="3" y1="18" x2="21" y2="18"></line>
+                            </svg>
+                        </button>
+                        <h3>Dashboard</h3>
+                    </div>
+                    <div class="mb-4">
+                        <div class="row justify-content-center gy-4">
+                            <div class="col-lg-4 col-sm-6">
+                                <a href="" class="dashboard-widget total-members">
+                                    <div class="dashboard-widget__top">
+                                        <span class="dashboard-widget__icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                                viewBox="0 0 24 24" fill="none" color="currentColor">
+                                                <path
+                                                    d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path
+                                                    d="M9 11C11.2091 11 13 9.20914 13 7C13 4.79086 11.2091 3 9 3C6.79086 3 5 4.79086 5 7C5 9.20914 6.79086 11 9 11Z"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path opacity="0.4"
+                                                    d="M23 21V19C23 17.9391 22.5786 16.9217 21.8284 16.1716C21.0783 15.4214 20.0609 15 19 15H17"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path opacity="0.4"
+                                                    d="M15 3C16.6569 3 18 4.34315 18 6C18 7.65685 16.6569 9 15 9"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                            </svg>
+                                        </span>
+                                        <h3 class="dashboard-widget__number">532</h3>
+                                    </div>
+                                    <div class="dashboard-widget__body">
+                                        <span class="dashboard-widget__title">Total Members</span>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <div class="col-lg-4 col-sm-6">
+                                <a href="" class="dashboard-widget pending-subscriptions">
+                                    <div class="dashboard-widget__top">
+                                        <span class="dashboard-widget__icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                                viewBox="0 0 24 24" fill="none" color="currentColor">
+                                                <path
+                                                    d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path opacity="0.4" d="M12 8V13" stroke="currentColor" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round" />
+                                                <path d="M14.5 16.5L12 13" stroke="currentColor" stroke-width="2"
+                                                    stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                        </span>
+                                        <h3 class="dashboard-widget__number">12</h3>
+                                    </div>
+                                    <div class="dashboard-widget__body">
+                                        <span class="dashboard-widget__title">Pending Subscriptions</span>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <div class="col-lg-4 col-sm-6">
+                                <a href="" class="dashboard-widget active-trainers">
+                                    <div class="dashboard-widget__top">
+                                        <span class="dashboard-widget__icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                                viewBox="0 0 24 24" fill="none" color="currentColor">
+                                                <path
+                                                    d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path
+                                                    d="M9 11C11.2091 11 13 9.20914 13 7C13 4.79086 11.2091 3 9 3C6.79086 3 5 4.79086 5 7C5 9.20914 6.79086 11 9 11Z"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round" />
+                                                <path opacity="0.4" d="M17 10L19 12L23 8" stroke="currentColor"
+                                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                        </span>
+                                        <h3 class="dashboard-widget__number">15</h3>
+                                    </div>
+                                    <div class="dashboard-widget__body">
+                                        <span class="dashboard-widget__title">Active Trainers</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="table-wrapper custom--card overflow-hidden">
+                        <div class="table-top gap-3 p-4 pb-0 flex-align align-items-center justify-content-between">
+                            <h5 class="mb-0">Shares History</h5>
+                            <div class="table-top-filter flex-1">
+                                <form>
+                                    <div class="input-group input--group">
+                                        <input type="search" class="form-control form--control" placeholder="Search...">
+                                        <button class="input-group-text" type="submit">
+                                            <i class="fa-solid fa-magnifying-glass"></i>
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="table-wrapper-body p-4">
+                            <table class="table table--responsive--lg">
+                                <thead>
+                                    <tr>
+                                        <th>Invoice No</th>
+                                        <th>Customer</th>
+                                        <th>Date</th>
+                                        <th>Amount</th>
+                                        <th>Status</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td data-label="Invoice No">#95954</td>
+                                        <td data-label="Customer">
+                                            <div class="customer flex-align">
+                                                <div class="customer__content">
+                                                    <h6 class="customer__name">Tomaslau</h6>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td data-label="Date">01-Jan-2023</td>
+                                        <td data-label="Total Click">45745</td>
+                                        <td data-label="Status"><span class="badge badge--success"> Completed </span>
+                                        </td>
+                                        <td data-label="Action">
+                                            <div class="action-buttons">
+                                                <div class="dropdown">
+                                                    <button class="action-btn" type="button" data-bs-toggle="dropdown"
+                                                        aria-expanded="false">
+                                                        <i class="fas fa-ellipsis-v"></i>
+                                                    </button>
+                                                    <ul class="dropdown-menu">
+                                                        <li><a class="dropdown-item" href="#">Action</a></li>
+                                                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                                                        <li><a class="dropdown-item" href="#">Something else here</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td data-label="Invoice No">#95954</td>
+                                        <td data-label="Customer">
+                                            <div class="customer flex-align">
+                                                <div class="customer__content">
+                                                    <h6 class="customer__name">Erwin E. Brown</h6>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td data-label="Date">01-Jan-2023</td>
+                                        <td data-label="Total Click">4747</td>
+                                        <td data-label="Status"><span class="badge badge--primary"> Done </span></td>
+                                        <td data-label="Action">
+                                            <div class="action-buttons">
+                                                <button type="button" class="action-btn edit-btn"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="Edit"> <i class="fas fa-pen"></i></button>
+                                                <button type="button" class="action-btn delete-btn"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="Delete"><i class="fas fa-trash-alt"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td data-label="Invoice No">#95954</td>
+                                        <td data-label="Customer">
+                                            <div class="customer flex-align">
+                                                <div class="customer__content">
+                                                    <h6 class="customer__name">Margeret V. Ligon</h6>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td data-label="Date">01-Jan-2023</td>
+                                        <td data-label="Total Click">5744</td>
+                                        <td data-label="Status"><span class="badge badge--success"> Approved </span>
+                                        </td>
+                                        <td data-label="Action">
+                                            <div class="action-buttons">
+                                                <button type="button" class="action-btn edit-btn"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="Edit"> <i class="fas fa-pen"></i></button>
+                                                <button type="button" class="action-btn delete-btn"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="Delete"><i class="fas fa-trash-alt"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td data-label="Invoice No">#95954</td>
+                                        <td data-label="Customer">
+                                            <div class="customer flex-align">
+                                                <div class="customer__content">
+                                                    <h6 class="customer__name">Jose D. Delacruz</h6>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td data-label="Date">01-Jan-2023</td>
+                                        <td data-label="Total Click">59853</td>
+                                        <td data-label="Status"><span class="badge badge--info"> Completed </span></td>
+                                        <td data-label="Action">
+                                            <div class="action-buttons">
+                                                <button type="button" class="action-btn edit-btn"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="Edit"> <i class="fas fa-pen"></i></button>
+                                                <button type="button" class="action-btn delete-btn"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="Delete"><i class="fas fa-trash-alt"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td data-label="Invoice No">#95954</td>
+                                        <td data-label="Customer">
+                                            <div class="customer flex-align">
+                                                <div class="customer__content">
+                                                    <h6 class="customer__name">Luke J. Sain</h6>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td data-label="Date">01-Jan-2023</td>
+                                        <td data-label="Total Click">383455</td>
+                                        <td data-label="Status"><span class="badge badge--warning"> Completed </span>
+                                        </td>
+                                        <td data-label="Action">
+                                            <div class="action-buttons">
+                                                <button type="button" class="action-btn edit-btn"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="Edit"> <i class="fas fa-pen"></i></button>
+                                                <button type="button" class="action-btn delete-btn"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="Delete"><i class="fas fa-trash-alt"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td data-label="Invoice No">#95954</td>
+                                        <td data-label="Customer">
+                                            <div class="customer flex-align">
+                                                <div class="customer__content">
+                                                    <h6 class="customer__name">Jamal Burnett</h6>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td data-label="Date">01-Jan-2023</td>
+                                        <td data-label="Total Click">284234</td>
+                                        <td data-label="Status"><span class="badge badge--secondary"> Completed </span>
+                                        </td>
+                                        <td data-label="Action">
+                                            <div class="action-buttons">
+                                                <button type="button" class="action-btn edit-btn"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="Edit"> <i class="fas fa-pen"></i></button>
+                                                <button type="button" class="action-btn delete-btn"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="Delete"><i class="fas fa-trash-alt"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td data-label="Invoice No">#95954</td>
+                                        <td data-label="Customer">
+                                            <div class="customer flex-align">
+                                                <div class="customer__content">
+                                                    <h6 class="customer__name">Jamal Burnett</h6>
+                                                </div>
+                                            </div>
+                                        </td>
+                                        <td data-label="Date">01-Jan-2023</td>
+                                        <td data-label="Total Click">8953</td>
+                                        <td data-label="Status"><span class="badge badge--danger"> Cancel </span></td>
+                                        <td data-label="Action">
+                                            <div class="action-buttons">
+                                                <button type="button" class="action-btn edit-btn"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="Edit"> <i class="fas fa-pen"></i></button>
+                                                <button type="button" class="action-btn delete-btn"
+                                                    data-bs-toggle="tooltip" data-bs-placement="top"
+                                                    data-bs-title="Delete"><i class="fas fa-trash-alt"></i></button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+@@include('../layout/_footer.html')
+@@include('../layout/_template-bottom.html')

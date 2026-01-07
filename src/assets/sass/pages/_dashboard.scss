@@ -1,0 +1,157 @@
+/* ================================= Dashboard Css Start =========================== */
+
+.dashboard {
+  position: relative;
+  --inner-p: 24px;
+  --side-w: 310px;
+  background-color: hsl(var(--body-bg));
+
+  @include msm-screen {
+    --inner-p: 16px;
+  }
+
+  &__right {
+    width: calc(100% - var(--side-w));
+    margin-left: var(--side-w);
+
+    @include lg-screen {
+      width: 100%;
+      margin-left: 0;
+    }
+  }
+}
+
+.dashboard-wrapper {
+  --sidebar-w: 280px;
+  --gap: 40px;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap);
+}
+
+.dashboard-body {
+  width: calc(100% - (var(--sidebar-w) + var(--gap)));
+  @include lg-screen {
+    width: 100%;
+  }
+}
+
+.sidebar-control-btn,
+.sidebar-toggle-btn {
+  height: 42px;
+  width: 42px;
+  background-color: hsl(var(--base));
+  color: hsl(var(--black));
+  display: none;
+  place-content: center;
+  margin-bottom: 24px;
+  border-radius: 6px;
+}
+
+.sidebar-menu__close {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  font-size: 24px;
+}
+
+@media (max-width: 1199px) {
+  .sidebar-control-btn,
+  .sidebar-toggle-btn {
+    display: grid;
+  }
+
+  .sidebar-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100dvh;
+    width: 280px;
+    z-index: 99999;
+    transform: translateX(-100%);
+    transition: all 0.3s ease-in-out;
+    background-color: hsl(var(--white));
+    border-radius: 0px 12px 12px 0;
+  }
+
+  .sidebar-menu.show {
+    transform: translateX(0);
+  }
+}
+
+.total-order {
+  --this-color: var(--base);
+}
+
+.unpaid-order {
+  --this-color: var(--secondary);
+}
+
+.pending-order {
+  --this-color: var(--warning);
+}
+
+.process-order {
+  --this-color: var(--info);
+}
+
+.complete-order {
+  --this-color: var(--success);
+}
+
+.canceled-order {
+  --this-color: var(--danger);
+}
+
+.dashboard-widget {
+  display: block;
+  padding: 20px;
+  position: relative;
+  background: hsl(var(--section-two-bg));
+  border: 1px solid hsl(var(--black) / 0.1);
+  border-radius: 10px;
+  &__shape {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+  }
+  &__icon {
+    color: hsl(var(--black));
+    height: 46px;
+    width: 46px;
+    display: grid;
+    place-content: center;
+    background-color: hsl(var(--base));
+    border-radius: 8px;
+    svg {
+      height: 24px;
+      width: 24px;
+    }
+  }
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  &__title {
+    @include fs-20;
+    font-family: var(--heading-font);
+    color: hsl(var(--heading-color));
+    font-weight: 700;
+  }
+  &__shape {
+    svg {
+      height: 48px;
+      width: 48px;
+      color: hsl(var(--black) / 0.05);
+    }
+  }
+  &__number {
+    margin-bottom: 0px;
+    font-weight: 500;
+  }
+}
+
+// ========== Dashboard Body End ===============

@@ -1,0 +1,77 @@
+@@include('../layout/_template-top.html')
+@@include('../layout/_header.html')
+<main>
+    @@include('../layout/_breadcrumb.html', {
+    "breadcrumbText": "Blog & Articles"
+    })
+    <!--==========================  blog Section Start  ==========================-->
+    <section class="blog-section my-120">
+        <div class="container">
+            <div class="row mt-60 gy-4 justify-content-center">
+                <div class="col-lg-4 col-md-6">
+                    @@include('../layout/_blog-card.html', {
+                    "image": "assets/images/thumbs/blog1.png",
+                    "category": "Workout",
+                    "date": "18 Jun 2022",
+                    "title": "Best Recovery Techniques After an Intense Workout"
+                    })
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    @@include('../layout/_blog-card.html', {
+                    "image": "assets/images/thumbs/blog2.png",
+                    "category": "Excersice",
+                    "date": "18 Jun 2022",
+                    "title": "How to Stay Consistent with Your Fitness Routine"
+                    })
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    @@include('../layout/_blog-card.html', {
+                    "image": "assets/images/thumbs/blog3.png",
+                    "category": "Weight Loss",
+                    "date": "18 Jun 2022",
+                    "title": "Strength vs. Cardio: Which Should You Prioritize?"
+                    })
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    @@include('../layout/_blog-card.html', {
+                    "image": "assets/images/thumbs/blog2.png",
+                    "category": "Excersice",
+                    "date": "18 Jun 2022",
+                    "title": "How to Stay Consistent with Your Fitness Routine"
+                    })
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    @@include('../layout/_blog-card.html', {
+                    "image": "assets/images/thumbs/blog3.png",
+                    "category": "Weight Loss",
+                    "date": "18 Jun 2022",
+                    "title": "Strength vs. Cardio: Which Should You Prioritize?"
+                    })
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    @@include('../layout/_blog-card.html', {
+                    "image": "assets/images/thumbs/blog2.png",
+                    "category": "Excersice",
+                    "date": "18 Jun 2022",
+                    "title": "How to Stay Consistent with Your Fitness Routine"
+                    })
+                </div>
+            </div>
+            <div class="pagination-wrapper">
+                <div class="pagination-title">Showing 1-12 of 24 results</div>
+                <ul class="pagination">
+                    <li class="page-item"><a href="#" class="page-link"><i class="fa-solid fa-chevron-left"></i></a></li>
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item"><a href="#" class="page-link"><i class="fa-solid fa-chevron-right"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!--==========================  blog Section End  ==========================-->
+
+</main>
+<!-- Footer -->
+@@include('../layout/_footer.html')
+@@include('../layout/_template-bottom.html')

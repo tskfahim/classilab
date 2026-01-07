@@ -1,0 +1,40 @@
+<!-- ==================== Blog Start Here ==================== -->
+<section class="blog my-120">
+    <div class="container">
+        <div class="d-flex flex-wrap gap-4 justify-content-between align-items-end">
+            <div class="section-title">
+                <h2 class="section-title__title">Latest Articles <span class="d-block">Blog</span></h2>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+                <a href="blog.html" class="btn btn--base">View All</a>
+            </div>
+        </div> 
+        <div class="row mt-60 gy-4 justify-content-center">
+            <div class="col-lg-4 col-md-6">
+                @@include('../layout/_blog-card.html', {
+                "image": "assets/images/thumbs/blog1.png",
+                "category": "Workout",
+                "date": "18 Jun 2022",
+                "title": "Best Recovery Techniques After an Intense Workout"
+                })
+            </div>
+            <div class="col-lg-4 col-md-6">
+                @@include('../layout/_blog-card.html', {
+                "image": "assets/images/thumbs/blog2.png",
+                "category": "Excersice",
+                "date": "18 Jun 2022",
+                "title": "How to Stay Consistent with Your Fitness Routine"
+                })
+            </div>
+            <div class="col-lg-4 col-md-6">
+                @@include('../layout/_blog-card.html', { 
+                "image": "assets/images/thumbs/blog3.png",
+                "category": "Weight Loss",
+                "date": "18 Jun 2022",
+                "title": "Strength vs. Cardio: Which Should You Prioritize?"
+                })
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ==================== Blog End Here ==================== -->

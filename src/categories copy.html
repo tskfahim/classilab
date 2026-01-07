@@ -1,0 +1,625 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title> Html Template</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Fontasosome -->
+  <link rel="stylesheet" href="assets/css/fontasosome.min.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- swiper -->
+  <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <!-- fancybox -->
+  <link rel="stylesheet" href="assets/css/fancybox.css">
+  <!-- Select2 -->
+  <link rel="stylesheet" href="assets/css/select2.min.css">
+  <!-- Odometer -->
+  <link rel="stylesheet" href="assets/css/odometer.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+  
+  <!--==================== Overlay Start ====================-->
+  <div class="body-overlay"></div>
+  <!--==================== Overlay End ====================-->
+
+  <!--==================== Sidebar Overlay End ====================-->
+  <div class="sidebar-overlay"></div>
+  <!--==================== Sidebar Overlay End ====================-->
+
+  <!-- ==================== Scroll to Top start ==================== --> 
+  <div class="progress-wrap">
+    <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+      <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
+    </svg>
+  </div>
+  <!-- ==================== Scroll to Top End Here ==================== -->
+
+  
+<!-- ==================== Header Start Here ==================== -->
+<header class="header" id="header" data-direction="top">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand logo-wrapper" href="index.html">
+                <img src="assets/images/logo/logo-w.png" alt="Logo" class="img-fluid">
+            </a>
+            <div class="d-flex align-items-center gap-2 order-1">
+                <a href="#" class="btn btn--sm btn--white"><i class="fa-solid fa-plus"></i> Post Ad</a>
+                <button class="navbar-toggler btn btn--base btn--sm btn--icon" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                        <a class="navbar-brand logo-wrapper" href="index.html">
+                            <img src="assets/images/logo/logo-white.png" alt="Logo" class="img-fluid">
+                        </a>
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <div class="navbar-nav justify-content-center flex-grow-1">
+                        <ul class="navbar-nav nav_list">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="categories.html">All Ads</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="navbar-nav justify-content-end me-lg-3">
+                        <ul class="navbar-nav nav_list">
+                            <li class="nav-item">
+                                <div class="dropdown lang-box">
+                                    <button class="lang-box-btn" data-bs-toggle="dropdown">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M7 8.37931H11.5M17 8.37931H14.5M11.5 8.37931H14.5M11.5 8.37931V7M14.5 8.37931C13.9725 10.2656 12.8679 12.0487 11.6071 13.6158M8.39286 17C9.41205 16.0628 10.5631 14.9134 11.6071 13.6158M11.6071 13.6158C10.9643 12.8621 10.0643 11.6426 9.80714 11.0909M11.6071 13.6158L13.5357 15.6207"></path>
+                                            <path d="M2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12Z"></path>
+                                        </svg>
+                                        <span class="text">English</span>
+                                    </button>
+                                    <ul class="dropdown-menu dropdown-menu-end">
+                                        <li class="lang-box-item">
+                                            <a href="#" class="lang-box-link">
+                                                <div class="thumb">
+                                                    <img src="assets/images/language/en.png" alt="img">
+                                                </div>
+                                                <span class="text">English</span>
+                                            </a>
+                                        </li>
+                                        <li class="lang-box-item">
+                                            <a href="#" class="lang-box-link">
+                                                <div class="thumb">
+                                                    <img src="assets/images/language/in.png" alt="img">
+                                                </div>
+                                                <span class="text">Hindi</span>
+                                            </a>
+                                        </li>
+                                        <li class="lang-box-item">
+                                            <a href="#" class="lang-box-link">
+                                                <div class="thumb">
+                                                    <img src="assets/images/language/bn.png" alt="img">
+                                                </div>
+                                                <span class="text">Bangla</span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="login.html">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M15.5 10.5C15.5 8.567 13.933 7 12 7C10.067 7 8.5 8.567 8.5 10.5C8.5 12.433 10.067 14 12 14C13.933 14 15.5 12.433 15.5 10.5Z"></path>
+                                        <path d="M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12Z"></path>
+                                        <path d="M18 20C18 16.6863 15.3137 14 12 14C8.68629 14 6 16.6863 6 20"></path>
+                                    </svg>
+                                    <span>Login</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<!-- ==================== Header End Here ==================== -->
+<main>
+    <!-- ==================== Breadcrumb Start Here ==================== -->
+    <section class="breadcrumb">
+    </section>
+    <!-- ==================== Breadcrumb End Here ==================== -->
+
+    <section class="categories-headers ">
+        <div class="container">
+            <div class="categories-headers__conten">
+                <div class="row gy-4  justify-content-between">
+                    <div class="col-xl-6 col-lg-6">
+                        <h5 class="categories-headers__title">Buy, Sell, Rent or Find Anything in Bangladesh</h5>
+                        <ul class="categories-headers__list">
+                            <li><a href="index.html">Home</a></li>
+                            <li><i class="fa-solid fa-angles-right"></i></li>
+                            <li><a href="javascript:void(0);">Categories</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-xl-6 col-lg-6">
+                        <form action="">
+                            <div class="input-group input--group">
+                                <input type="search" class="form-control form--control form--control-lg" placeholder="Search in header...">
+                                <button class="input-group-text" type="submit">
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <hr>
+                <div class="row gy-4">
+                    <div class="col-xl-3 col-lg-6">
+                        <label for="locations" class="form--label">Select Location</label>
+                        <select name="locations" id="locations" class="select2 form-select form--select">
+                            <option value="1" data-icon="assets/images/locations/liberty.png">Istanbul</option>
+                            <option value="2" data-icon="assets/images/locations/eiffel.png">New York</option>
+                            <option value="3" data-icon="assets/images/locations/leaning.png">Tokyo</option>
+                            <option value="4" data-icon="assets/images/locations/london.png">London</option>
+                            <option value="5" data-icon="assets/images/locations/paris.png">Paris</option>
+                            <option value="6" data-icon="assets/images/locations/pagoda.png">Bangkok</option>
+                        </select>
+                    </div>
+                    <div class="col-xl-3 col-lg-6">
+                        <label for="categories" class="form--label">Select Category</label>
+                        <select class="select2 form-select form--select" name="categories" id="categories">
+                            <option value="US" data-icon="assets/images/category/mobiles.png">Mobile Phones</option>
+                            <option value="CA" data-icon="assets/images/category/electronics.png">Electronics</option>
+                            <option value="GB" data-icon="assets/images/category/vehicles.png">Vehicles</option>
+                            <option value="AU" data-icon="assets/images/category/property.png">Property</option>
+                            <option value="AU" data-icon="assets/images/category/home-electronics.png">Home &amp; Living
+                            </option>
+                            <option value="AU" data-icon="assets/images/category/pet.png">Pets &amp; Animals</option>
+                            <option value="AU" data-icon="assets/images/category/mens-fashion.png">Men's Fashion
+                            </option>
+                            <option value="AU" data-icon="assets/images/category/womens-fashion.png">Women's Fashion
+                            </option>
+                            <option value="AU" data-icon="assets/images/category/sports.png">Hobbies, Sports &amp; Kids
+                            </option>
+                            <option value="AU" data-icon="assets/images/category/agricultural.png">Agriculture</option>
+                            <option value="AU" data-icon="assets/images/category/essentials.png">Essentials</option>
+                            <option value="AU" data-icon="assets/images/category/services.png">Services</option>
+                        </select>
+                    </div>
+                    <div class="col-xl-2 col-lg-4">
+                        <label for="type" class="form--label">Type</label>
+                        <select class="select2 form-select form--select" name="type" id="type">
+                            <option value="sell">Sell</option>
+                            <option value="buy">Buy</option>
+                            <option value="rent">Rent</option>
+                        </select>
+                    </div>
+                    <div class="col-xl-2 col-lg-4">
+                        <label for="condition" class="form--label">Condition</label>
+                        <select class="select2 form-select form--select" name="condition" id="condition">
+                            <option value="new">New</option>
+                            <option value="used">Used</option>
+                            <option value="for-sale">For Sale</option>
+                        </select>
+                    </div>
+                    <div class="col-xl-2 col-lg-4">
+                        <label for="sort-by" class="form--label">Sort By</label>
+                        <select class="select2 form-select form--select" name="sort-by" id="sort-by">
+                            <option value="1">Newest to Low</option>
+                            <option value="2">Oldest to High</option>
+                            <option value="3">Lowest to High</option>
+                            <option value="4">High to Low</option>
+                            <option value="5">Oldest to Top</option>
+                            <option value="6">Newest to Low</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 position-relative">
+                    <div class="categories-border"></div>
+                    <div class="categories-sticky">
+                        <div class="categories-sidebar">
+                            <a href="#" class="categories-sidebar__allcategory">
+                                <i class="fa-solid fa-arrow-left-long"></i>
+                                <span>All Categories</span>
+                            </a>
+                            <h5 class="categories-sidebar__title">
+                                <figure><img src="assets/images/category/mobiles.png" alt="icon"></figure>
+                                <span>Mobile Phones</span>
+                            </h5>
+                            <ul class="categories-sidebar__list">
+                                <li>
+                                    <a href="#">
+                                        <i class="fa-solid fa-mobile-screen"></i>
+                                        <span class="d-flex flex-wrap">
+                                            <span>Mobile Phones</span>
+                                            <sub>(100)</sub>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fa-solid fa-charging-station"></i>
+                                        <span class="d-flex flex-wrap">
+                                            <span>Mobile Accessories</span>
+                                            <sub>(20)</sub>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fa-regular fa-clock"></i>
+                                        <span class="d-flex flex-wrap">
+                                            <span>Smart Watch</span>
+                                            <sub>(42)</sub>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fa-solid fa-sim-card"></i>
+                                        <span class="d-flex flex-wrap">
+                                            <span>Mobile SIM Cards</span>
+                                            <sub>(20)</sub>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fa-solid fa-walkie-talkie"></i>
+                                        <span class="d-flex flex-wrap">
+                                            <span>Mobile Services</span>
+                                            <sub>(20)</sub>
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="categories-sticky">
+                        <div class="categories-content">
+                            <div class="categories-content__header">
+                                <span class="fw-medium">Showing 1-25 of 72,226 ads</span>
+
+                                <div class="d-flex align-items-center gap-4">
+                                    <div class="dropdown sort-by">
+                                        <button class="dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                            Sort by Product
+                                        </button>
+                                        <ul class="dropdown-menu dropdown-menu-end">
+                                            <li><a class="dropdown-item" href="#">Newest to Low</a></li>
+                                            <li><a class="dropdown-item" href="#">Oldest to High</a></li>
+                                            <li><a class="dropdown-item" href="#">Lowest to High</a></li>
+                                            <li><a class="dropdown-item" href="#">High to Low</a></li>
+                                            <li><a class="dropdown-item" href="#">Oldest to Top</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="categories-content__header-gl">
+                                        <button class="grid-view"><i class="fa-solid fa-table-cells-large"></i></button>
+                                        <button class="list-view active"><i class="fa-solid fa-table-list"></i></button>
+                                    </div>  
+                                </div>
+                            </div>
+                            <div class="row gy-4 pt-4">
+                                <div class="product-item product-list-view col-xl-12">
+                                    <div class="featured-item">
+                                        <div class="feature-badge">
+                                            <span>Featured</span>
+                                        </div>
+                                        <div class="featured-item__img">
+                                            <figure>
+                                                <img src="assets/images/thumbs/phone1.png" alt="Featured Image">
+                                            </figure>
+                                            <figure>
+                                                <img src="assets/images/thumbs/phone2.png" alt="Featured Image">
+                                            </figure>
+                                            <figure>
+                                                <img src="assets/images/thumbs/phone3.png" alt="Featured Image">
+                                            </figure>
+                                        </div>
+                                        <div class="featured-item__content">
+                                            <div class="featured-item__meta">
+                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                                    <circle cx="1.5" cy="1.5" r="1.5" transform="matrix(1 0 0 -1 16 8)">
+                                                    </circle>
+                                                    <path d="M2.77423 11.1439C1.77108 12.2643 1.7495 13.9546 2.67016 15.1437C4.49711 17.5033 6.49674 19.5029 8.85633 21.3298C10.0454 22.2505 11.7357 22.2289 12.8561 21.2258C15.8979 18.5022 18.6835 15.6559 21.3719 12.5279C21.6377 12.2187 21.8039 11.8397 21.8412 11.4336C22.0062 9.63798 22.3452 4.46467 20.9403 3.05974C19.5353 1.65481 14.362 1.99377 12.5664 2.15876C12.1603 2.19608 11.7813 2.36233 11.472 2.62811C8.34412 5.31646 5.49781 8.10211 2.77423 11.1439Z">
+                                                    </path>
+                                                </svg>
+                                                <span>Mobile Phones</span>
+                                            </div>
+                                            <a href="#" class="featured-item__title">
+                                                Samsung 6 Month Use For Sale
+                                            </a>
+                                            <ul class="featured-item__list">
+                                                <li>
+                                                    <i class="fa-solid fa-clock"></i>
+                                                    <span>30 Dec 10:43 pm</span>
+                                                </li>
+                                                <li>.</li>
+                                                <li>
+                                                    <i class="fa-solid fa-location-dot"></i>
+                                                    <span>123 Main St, New York</span>
+                                                </li>
+                                            </ul>
+                                            <p class="featured-item__description">
+                                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+                                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+                                            </p>
+                                            <div class="featured-item__price">
+                                                $12,000 <sup>USD</sup>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-item product-list-view col-xl-12">
+                                    <div class="featured-item featured-item--single">
+                                        <div class="featured-item__img">
+                                            <figure>
+                                                <img src="assets/images/thumbs/laptop1.png" alt="Featured Image">
+                                            </figure>
+                                        </div>
+                                        <div class="featured-item__content">
+                                            <div class="featured-item__meta">
+                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                                    <circle cx="1.5" cy="1.5" r="1.5" transform="matrix(1 0 0 -1 16 8)">
+                                                    </circle>
+                                                    <path d="M2.77423 11.1439C1.77108 12.2643 1.7495 13.9546 2.67016 15.1437C4.49711 17.5033 6.49674 19.5029 8.85633 21.3298C10.0454 22.2505 11.7357 22.2289 12.8561 21.2258C15.8979 18.5022 18.6835 15.6559 21.3719 12.5279C21.6377 12.2187 21.8039 11.8397 21.8412 11.4336C22.0062 9.63798 22.3452 4.46467 20.9403 3.05974C19.5353 1.65481 14.362 1.99377 12.5664 2.15876C12.1603 2.19608 11.7813 2.36233 11.472 2.62811C8.34412 5.31646 5.49781 8.10211 2.77423 11.1439Z">
+                                                    </path>
+                                                </svg>
+                                                <span>Mobile Phones</span>
+                                            </div>
+                                            <a href="#" class="featured-item__title">
+                                                Laptop 6 Month Use For Sale
+                                            </a>
+                                            <ul class="featured-item__list">
+                                                <li>
+                                                    <i class="fa-solid fa-clock"></i>
+                                                    <span>30 Dec 10:43 pm</span>
+                                                </li>
+                                                <li>.</li>
+                                                <li>
+                                                    <i class="fa-solid fa-location-dot"></i>
+                                                    <span>123 Main St, New York</span>
+                                                </li>
+                                            </ul>
+                                            <p class="featured-item__description">
+                                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+                                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+                                            </p>
+                                            <div class="featured-item__price">
+                                                $12,000 <sup>USD</sup>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="sell-ads">
+                                        <div class="sell-ads__img">
+                                            <img src="assets/images/thumbs/sell-ads1.png" alt="Sell Ads">
+                                        </div>
+                                        <div class="sell-ads__content">
+                                            <h5 class="sell-ads__title">Have Something to Sell?</h5>
+                                            <p class="sell-ads__description">Post your items for free and get the best
+                                                price
+                                                for your products.</p>
+                                            <a href="#" class="btn btn--base btn--sm">Sell Anything Fast on
+                                                ClassiLab</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-item product-list-view col-xl-12">
+                                    <div class="featured-item featured-item--single">
+                                        <div class="featured-item__img">
+                                            <figure>
+                                                <img src="assets/images/thumbs/phone2.png" alt="Featured Image">
+                                            </figure>
+                                        </div>
+                                        <div class="featured-item__content">
+                                            <div class="featured-item__meta">
+                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                                    <circle cx="1.5" cy="1.5" r="1.5" transform="matrix(1 0 0 -1 16 8)">
+                                                    </circle>
+                                                    <path d="M2.77423 11.1439C1.77108 12.2643 1.7495 13.9546 2.67016 15.1437C4.49711 17.5033 6.49674 19.5029 8.85633 21.3298C10.0454 22.2505 11.7357 22.2289 12.8561 21.2258C15.8979 18.5022 18.6835 15.6559 21.3719 12.5279C21.6377 12.2187 21.8039 11.8397 21.8412 11.4336C22.0062 9.63798 22.3452 4.46467 20.9403 3.05974C19.5353 1.65481 14.362 1.99377 12.5664 2.15876C12.1603 2.19608 11.7813 2.36233 11.472 2.62811C8.34412 5.31646 5.49781 8.10211 2.77423 11.1439Z">
+                                                    </path>
+                                                </svg>
+                                                <span>Mobile Phones</span>
+                                            </div>
+                                            <a href="#" class="featured-item__title">
+                                                Samsung 6 Month Use For Sale
+                                            </a>
+                                            <ul class="featured-item__list">
+                                                <li>
+                                                    <i class="fa-solid fa-clock"></i>
+                                                    <span>30 Dec 10:43 pm</span>
+                                                </li>
+                                                <li>.</li>
+                                                <li>
+                                                    <i class="fa-solid fa-location-dot"></i>
+                                                    <span>123 Main St, New York</span>
+                                                </li>
+                                            </ul>
+                                            <p class="featured-item__description">
+                                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+                                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+                                            </p>
+                                            <div class="featured-item__price">
+                                                $12,000 <sup>USD</sup>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="product-item product-list-view col-xl-12">
+                                    <div class="featured-item featured-item--single">
+                                        <div class="featured-item__img">
+                                            <figure>
+                                                <img src="assets/images/thumbs/car1.png" alt="Featured Image">
+                                            </figure>
+                                        </div>
+                                        <div class="featured-item__content">
+                                            <div class="featured-item__meta">
+                                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                                    <circle cx="1.5" cy="1.5" r="1.5" transform="matrix(1 0 0 -1 16 8)">
+                                                    </circle>
+                                                    <path d="M2.77423 11.1439C1.77108 12.2643 1.7495 13.9546 2.67016 15.1437C4.49711 17.5033 6.49674 19.5029 8.85633 21.3298C10.0454 22.2505 11.7357 22.2289 12.8561 21.2258C15.8979 18.5022 18.6835 15.6559 21.3719 12.5279C21.6377 12.2187 21.8039 11.8397 21.8412 11.4336C22.0062 9.63798 22.3452 4.46467 20.9403 3.05974C19.5353 1.65481 14.362 1.99377 12.5664 2.15876C12.1603 2.19608 11.7813 2.36233 11.472 2.62811C8.34412 5.31646 5.49781 8.10211 2.77423 11.1439Z">
+                                                    </path>
+                                                </svg>
+                                                <span>Mobile Phones</span>
+                                            </div>
+                                            <a href="#" class="featured-item__title">
+                                                Samsung 6 Month Use For Sale
+                                            </a>
+                                            <ul class="featured-item__list">
+                                                <li>
+                                                    <i class="fa-solid fa-clock"></i>
+                                                    <span>30 Dec 10:43 pm</span>
+                                                </li>
+                                                <li>.</li>
+                                                <li>
+                                                    <i class="fa-solid fa-location-dot"></i>
+                                                    <span>123 Main St, New York</span>
+                                                </li>
+                                            </ul>
+                                            <p class="featured-item__description">
+                                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+                                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+                                            </p>
+                                            <div class="featured-item__price">
+                                                $12,000 <sup>USD</sup>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+<!-- Footer -->
+<!-- ==================== Footer Start Here ==================== -->
+<footer class="footer-area">
+    <div class="pb-60 pt-120">
+        <div class="container">
+            <div class="row justify-content-center gy-5">
+                <div class="col-xl-4 col-lg-6 col-md-6">
+                    <div class="footer-item">
+                        <div class="footer-item__logo">
+                            <a href="index.html"> <img src="assets/images/logo/logo-white.png" alt=""></a>
+                        </div>
+                        <p class="footer-item__desc"> 
+                            Empowering creators, marketers, and businesses with AI-driven writing and SEO optimization tools. Create smarter, ClassiLab.
+                        </p> 
+                        <ul class="social-list">
+                            <li class="social-list__item"><a href="https://www.facebook.com" class="social-list__link flex-center"><i class="fab fa-facebook-f"></i></a> </li>
+                            <li class="social-list__item"><a href="https://www.twitter.com" class="social-list__link flex-center active"> <i class="fa-brands fa-x-twitter"></i></a></li>
+                            <li class="social-list__item"><a href="https://www.linkedin.com" class="social-list__link flex-center"> <i class="fab fa-linkedin-in"></i></a></li>
+                            <li class="social-list__item"><a href="https://www.pinterest.com" class="social-list__link flex-center"> <i class="fab fa-instagram"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-2 col-md6 col-sm-6 col-xsm-6">
+                    <div class="footer-item">
+                        <h5 class="footer-item__title">Useful Link</h5>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item"><a href="index.html" class="footer-menu__link">Home </a></li>
+                            <li class="footer-menu__item"><a href="about.html" class="footer-menu__link">About Us </a></li>
+                            <li class="footer-menu__item"><a href="#" class="footer-menu__link">Ads </a></li>
+                            <li class="footer-menu__item"><a href="faq.html" class="footer-menu__link">FAQ</a></li> 
+                        </ul>
+                    </div>
+                </div>
+
+
+                <div class="col-xl-2 col-md-6 col-sm-6 col-xsm-6">
+                    <div class="footer-item">
+                        <h5 class="footer-item__title">Use Case</h5>
+                        <ul class="footer-menu">
+                            <li class="footer-menu__item">
+                                <a href="contact.html" class="footer-menu__link">Contact</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Privacy Policy</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Terms of Service</a>
+                            </li>
+                            <li class="footer-menu__item">
+                                <a href="javascript:void(0)" class="footer-menu__link">Security Policy</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-6 col-md-6">
+                    <div class="footer-item newsletter-footer ms-xl-5"> 
+                        <h5 class="footer-item__title">Subscribe news latter</h5>
+                        <span class="footer-item__desc">Subscribe to our newsletter to receive the latest news and updates.</span>
+                        <form action="#">
+                            <div class="input-group input--group">
+                                <input type="search" class="form-control form--control" placeholder="Search...">
+                                <button class="input-group-text" type="submit">
+                                    <i class="fa-regular fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer Top End-->
+    <!-- bottom Footer -->
+    <div class="container">
+        <div class="bottom-footer">
+            <div class="row gy-3">
+                <div class="col-md-12 text-center">
+                    <p class="bottom-footer-text"> © Copyright 2026 . All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- ==================== Footer End Here ==================== -->
+
+        <!-- Jquery js -->
+        <script src="assets/js/jquery-3.7.1.min.js"></script> 
+        <!-- Bootstrap Bundle Js -->
+        <script src="assets/js/boostrap.bundle.min.js"></script> 
+        <!-- Sticky Sidebar -->
+        <script src="assets/js/sticky-sidebar.min.js"></script>
+        <!-- Swiper js -->
+        <script src="assets/js/swiper-bundle.min.js"></script>
+        <!-- Fancybox -->
+        <script src="assets/js/fancybox.umd.js"></script> 
+        <!-- Select2 -->
+        <script src="assets/js/select2.min.js"></script>  
+        <!-- Odometer js -->
+        <script src="assets/js/odometer.min.js"></script> 
+
+        <!-- main js -->
+        <script src="assets/js/main.js"></script>
+    
+</body></html>

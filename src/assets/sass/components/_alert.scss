@@ -1,0 +1,178 @@
+/* ====================================== Alert Css Start =============================== */
+.alert {
+  margin-bottom: 0;
+  font-weight: 400;
+  padding: 17px 24px;
+  border-radius: 5px; 
+  position: relative;
+  display: flex; 
+  gap: 10px;
+
+  @include md-screen {
+    padding: 16px;
+  }
+
+  @include msm-screen {
+    padding: 12px;
+  }
+
+  &__icon {
+    font-size: 1.5rem;
+    line-height: 1;
+  }
+
+  &__content {
+    @include md-screen {
+      padding-left: 16px;
+    }
+
+    @include msm-screen {
+      padding-left: 0;
+      width: 100%;
+      margin-top: 6px;
+    }
+  }
+
+  &__title {
+    @include fs-16;
+    color: hsl(var(--base-two) / 0.8);
+    font-weight: 600;
+    font-family: var(--heading-font);
+    margin-bottom: 6px;
+  }
+
+  &__desc {
+    color: hsl(var(--base-two) / 0.5);
+    display: block;
+    line-height: 1.375;
+
+    @include xsm-screen {
+      @include fs-13;
+    }
+  }
+
+  &__link {
+    position: relative;
+
+    &:hover {
+      &::before {
+        visibility: visible;
+        opacity: 1;
+        bottom: 0;
+      }
+    }
+
+    &::before {
+      position: absolute;
+      content: "";
+      left: 0;
+      bottom: -5px;
+      width: 100%;
+      height: 1px;
+      background-color: hsl(var(--base));
+      visibility: hidden;
+      opacity: 0;
+      transition: 0.2s ease-in-out;
+    }
+  }
+
+  &--base {
+    border-color: hsl(var(--base) / 0.6);
+    background-color: hsl(var(--base) / 0.1);
+    .alert__icon {
+      color: hsl(var(--base));
+    }
+    .alert__title {
+      color: hsl(var(--base));
+    }
+    .alert__desc {
+      color: hsl(var(--base) / 0.7);
+    }
+  }
+
+  &--primary {
+    border-color: hsl(var(--primary) / 0.6);
+    background-color: hsl(var(--primary) / 0.1);
+    .alert__icon {
+      color: hsl(var(--primary));
+    }
+    .alert__title {
+      color: hsl(var(--primary));
+    }
+    .alert__desc {
+      color: hsl(var(--primary) / 0.7);
+    }
+  }
+
+  &--success {
+    border-color: hsl(var(--success) / 0.6);
+    background-color: hsl(var(--success) / 0.1);
+    .alert__icon {
+      color: hsl(var(--success));
+    }
+    .alert__title {
+      color: hsl(var(--success));
+    }
+    .alert__desc {
+      color: hsl(var(--success) / 0.7);
+    }
+  }
+
+  &--info {
+    border-color: hsl(var(--info) / 0.6);
+    background-color: hsl(var(--info) / 0.1);
+    .alert__icon {
+      color: hsl(var(--info));
+    }
+    .alert__title {
+      color: hsl(var(--info));
+    }
+    .alert__desc {
+      color: hsl(var(--info) / 0.7);
+    }
+  }
+
+  &--danger {
+    border-color: hsl(var(--danger) / 0.6);
+    background-color: hsl(var(--danger) / 0.1);
+    .alert__icon {
+      color: hsl(var(--danger));
+    }
+    .alert__title {
+      color: hsl(var(--danger));
+    }
+    .alert__desc {
+      color: hsl(var(--danger) / 0.7);
+    }
+  }
+
+  &--warning {
+    border-color: hsl(var(--warning) / 0.6);
+    background-color: hsl(var(--warning) / 0.1);
+    .alert__icon {
+      color: hsl(var(--warning));
+    }
+    .alert__title {
+      color: hsl(var(--warning));
+    }
+    .alert__desc {
+      color: hsl(var(--warning) / 0.7);
+    }
+  }
+
+  &--secondary {
+    border-color: hsl(var(--secondary) / 0.6);
+    background-color: hsl(var(--secondary) / 0.1);
+    .alert__icon {
+      color: hsl(var(--secondary));
+    }
+    .alert__title {
+      color: hsl(var(--secondary));
+    }
+    .alert__desc {
+      color: hsl(var(--secondary) / 0.7);
+    }
+  }
+}
+
+/* ====================================== Alert Css End =============================== */

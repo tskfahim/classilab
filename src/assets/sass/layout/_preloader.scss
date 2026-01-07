@@ -1,0 +1,68 @@
+/* ================================= preload Css Start =========================== */
+#preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1040;
+  width: 100vw;
+  height: 100vh;
+  background-color: hsl(var(--body-bg));
+  backdrop-filter: blur(10px);
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  transition: height 0.5s, opacity 0.5s, border-radius 0.5s;
+
+  #text {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    @include sm-screen {
+      gap: 7px;
+    }
+
+    p {
+      color: hsl(var(--black)); 
+      font-weight: 800;
+      margin: 0;
+      opacity: 0;
+      animation: fadeIn 1.5s ease-in-out infinite;
+      font-family: var(--heading-font);
+      font-size: 60px;
+
+      @include sm-screen {
+        font-size: 40px;
+      }
+
+      &.active {
+        color: hsl(var(--base));
+      }
+
+      @for $i from 1 through 15 {
+        &:nth-child(#{$i}) {
+          animation-delay: ($i - 1) * 0.2s;
+        }
+      }
+
+    }
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ================================= preload Css End ===========================  */

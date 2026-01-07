@@ -1,0 +1,113 @@
+@@include('../layout/_template-top.html')
+@@include('../layout/_header.html')
+<main>
+    @@include('../layout/_breadcrumb.html', {
+    "breadcrumbText": "Contact Us"
+    })
+
+    <!--==========================  contact Section Start  ==========================-->
+    <section class="contact-section">
+        <div class="container">
+            <div class="row gy-4 justify-content-center">
+                <div class="col-lg-4 col-sm-6">
+                    <div class="custom--card contact-card">
+                        <div class="card-body">
+                            <span class="custom--badge badge--info">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </span>
+                            <h5 class="title">Phone Number</h5>
+                            <p><a href="tel:+0088889999" class="stretched-link">+000 8888 9999</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-sm-6">
+                    <div class="custom--card contact-card">
+                        <div class="card-body">
+                            <span class="custom--badge badge--warning">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </span>
+                            <h5 class="title">Our Address</h5>
+                            <p><a href="https://www.google.com/maps" target="_blank" class="stretched-link">2464 Royal
+                                    Ln. Mesa, New Jersey 45463</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-sm-12">
+                    <div class="custom--card contact-card">
+                        <div class="card-body">
+                            <span class="custom--badge badge--success">
+                                <i class="fa-solid fa-envelope"></i>
+                            </span>
+                            <h5 class="title">Email Address</h5>
+                            <p><a href="mailto:demo00@gmail.com" class="stretched-link">demo00@gmail.com</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row pt-60 gy-5 justify-content-between align-items-center">
+                <div class="col-xl-6 col-lg-6"> 
+                    <div class="contact-map ">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3624.556116216695!2d90.3994521752252!3d23.77717598862526!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c0a2c462655f%3A0x4162775b3469c21c!2sGym%20Hub!5e0!3m2!1sen!2sbd!4v1742866661668!5m2!1sen!2sbd"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                <div class="col-xl-6 col-lg-6">
+                    <div class="section-title">
+                        <h2 class="section-title__title">Need help? Contact us</h2>
+                    </div>
+                    <form action="" class="mt-60">
+                        <div class="row gy-4">
+                            <div class="col-md-12">
+                                <div class="form--group">
+                                    <label for="name" class="form--label">Name <span class="text-danger">*</span></label>
+                                    <input type="text" id="name" class="form--control"
+                                        placeholder="Enter your name">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form--group">
+                                    <label for="email" class="form--label">Email <span class="text-danger">*</span></label>
+                                    <input type="email" id="email" class="form--control"
+                                        placeholder="Enter your email">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form--group">
+                                    <label for="phone" class="form--label">Phone <span class="text-danger">*</span></label>
+                                    <input type="text" id="phone" class="form--control"
+                                        placeholder="Enter your phone number">
+                                </div>
+                            </div> 
+                            <div class="col-md-12">
+                                <div class="form--group">
+                                    <label for="subject" class="form--label">Subject <span class="text-danger">*</span></label>
+                                    <input type="text" id="subject" class="form--control"
+                                        placeholder="Enter your subject">
+                                </div>
+                            </div>
+                            <div class="col-md-12">
+                                <div class="form--group">
+                                    <label for="message" class="form--label">Message <span class="text-danger">*</span></label>
+                                    <textarea name="" id="message" class="form--control" rows="5"
+                                        placeholder="Enter your message"></textarea>
+                                </div>
+                            </div>
+                            <div class="col-md-12">
+                                <button type="submit" class="btn btn--base">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--==========================  contact Section End  ==========================--> 
+
+    @@include('../sections/_faq.html')
+
+    @@include('../sections/_call-to-action.html')
+</main>
+<!-- Footer -->
+@@include('../layout/_footer.html')
+@@include('../layout/_template-bottom.html')

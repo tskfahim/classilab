@@ -1,0 +1,93 @@
+/* ================================= Blog Section Css Start Here ============================= */
+.blog-item {
+  box-shadow: var(--box-shadow);
+  border: 1px solid hsl(var(--border-color)); 
+  border-radius: 12px;
+  overflow: hidden;
+  height: 100%;
+
+
+  &:hover {
+    .blog-item {
+      &__thumb {
+        img {
+          transform: scale(1.1);
+        }
+      }
+    }
+  }
+
+  &__thumb {
+    overflow: hidden; 
+    max-height: 300px;
+
+    &-link {
+      width: 100%;
+      height: 100%;
+
+      img {
+        transition: 0.2s linear;
+      }
+    }
+  }
+
+  &__content {
+    height: 100%; 
+    padding: 30px;
+    @include xsm-screen {
+      padding: 20px;
+    }
+    .custom--badge {
+      background-color: hsl(var(--base)) !important;
+      color: hsl(var(--black)) !important;
+    }
+  }
+
+  &__title {
+    margin-top: 20px;
+    margin-bottom: 0;
+    @include fs-29; 
+
+    @include md-screen {
+      @include fs-25;
+    }
+
+    @include sm-screen {
+      @include fs-23;
+    }
+
+    @include msm-screen {
+      margin-top: 15px;
+    }
+
+    &-link {
+      color: hsl(var(--heading-color));
+      @include line-clamp(2);  
+
+      &:hover {
+        color: hsl(var(--base-d-300));
+      }
+    }
+  }
+
+  &__desc {
+    margin-bottom: 25px;
+    @include line-clamp(3);
+
+    @include sm-screen {
+      margin-bottom: 15px;
+    }
+  }
+}
+
+.btn--simple {
+  color: hsl(var(--body-color));
+
+  &:hover {
+    color: hsl(var(--base));
+  }
+}
+
+
+/* Text Border Bottom Animation Css Ends */
+/* ================================= Blog Section Css End Here ================================= */

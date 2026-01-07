@@ -1,0 +1,87 @@
+/* ======================  Profile Section Start  ======================*/
+.profile-section {
+    .dropdown-menu {
+        --bs-dropdown-font-size: 0.835rem;
+    }
+    .list-unstyled {
+        display: grid;
+        gap: 6px;
+        margin-top: 10px;
+        li {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: rem(14px);
+            font-weight: 500;
+        }
+    }
+}
+
+.profile-box {
+    background-color: hsl(var(--section-two-bg));
+    padding: 2rem;
+    padding-bottom: 0;
+    border-radius: 1rem;
+    @include sm-screen {
+        padding: 1rem;
+        padding-bottom: 0;
+    }
+}
+
+.profile-content {
+    display: flex;
+    justify-content: space-between;
+    @include lg-screen {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    &__left {
+        display: flex;
+        align-items: stretch;
+        gap: 2rem;
+        @include sm-screen {
+            flex-direction: column;
+            gap: 1rem;
+        }
+    }
+    &__right {
+        display: grid;
+        align-items: stretch;
+        @include lg-screen {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+    }
+}
+
+.profile_card {
+    border: 1px solid hsl(var(--base-d-300));
+    padding: 0.6rem 1rem;
+    border-radius: 0.5rem;
+    min-width: 130px;
+    @include sm-screen {
+        min-width: 110px;
+    }
+}
+
+.profile-nav {
+    --bs-nav-link-padding-y: 0.3rem;
+    --bs-nav-link-padding-x: 1.4rem;
+    .nav-link {
+        color: hsl(var(--heading-color));
+        transition: all 0.3s ease;
+        border-top-left-radius: 0.4rem;
+        border-top-right-radius: 0.4rem;
+        font-weight: 500;
+        &:hover,
+        &.active {
+            color: hsl(var(--black));
+            background-color: hsl(var(--base));
+        }
+    }
+}
+/* ======================  Profile Section End  ======================*/
